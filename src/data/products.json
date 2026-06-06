@@ -1,0 +1,5944 @@
+[
+ {
+  "id": "general-2-0",
+  "code": "1002173",
+  "name": "COMBO JUVENIL",
+  "price": 1000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 2,
+  "img": "catalog/general_002_0.webp"
+ },
+ {
+  "id": "general-2-1",
+  "code": "1002179",
+  "name": "COMBO BELLEZA",
+  "price": 650000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 2,
+  "img": "catalog/general_002_1.webp"
+ },
+ {
+  "id": "general-3-0",
+  "code": "1002171",
+  "name": "COMBO COCINA MESA",
+  "price": 1000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 3,
+  "img": "catalog/general_003_0.webp"
+ },
+ {
+  "id": "general-3-1",
+  "code": "1002524",
+  "name": "COMBO FULL TV 43\"",
+  "price": 2000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 3,
+  "img": "catalog/general_003_1.webp"
+ },
+ {
+  "id": "general-3-2",
+  "code": "1002180",
+  "name": "COMBO ALIZZ",
+  "price": 500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 3,
+  "img": "catalog/general_003_2.webp"
+ },
+ {
+  "id": "general-4-0",
+  "code": "1002523",
+  "name": "COMBO FULL TV 32\"",
+  "price": 1000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 4,
+  "img": "catalog/general_004_0.webp"
+ },
+ {
+  "id": "general-4-1",
+  "code": "1002525",
+  "name": "COMBO FULL TV 55\"",
+  "price": 2500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 4,
+  "img": "catalog/general_004_1.webp"
+ },
+ {
+  "id": "general-4-2",
+  "code": "1002526",
+  "name": "COMBO XIAOMI",
+  "price": 800000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 4,
+  "img": "catalog/general_004_2.webp"
+ },
+ {
+  "id": "general-5-0",
+  "code": "1002548",
+  "name": "COMBO SUPER COCINA",
+  "price": 500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 5,
+  "img": "catalog/general_005_0.webp"
+ },
+ {
+  "id": "general-5-1",
+  "code": "1002547",
+  "name": "COMBO SAMSUNG",
+  "price": 800000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 5,
+  "img": "catalog/general_005_1.webp"
+ },
+ {
+  "id": "general-5-2",
+  "code": "1002549",
+  "name": "COMBO SUPER PELICULA",
+  "price": 1000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 5,
+  "img": "catalog/general_005_2.webp"
+ },
+ {
+  "id": "general-7-0",
+  "code": "1002492",
+  "name": "TELEVISOR SMART KRONO 24\"",
+  "price": 633000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 7,
+  "img": "catalog/general_007_0.webp"
+ },
+ {
+  "id": "general-7-1",
+  "code": "1001122",
+  "name": "TV SAMSUNG 32” SMART TV",
+  "price": 1217000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 7,
+  "img": "catalog/general_007_1.webp"
+ },
+ {
+  "id": "general-7-2",
+  "code": "1002434",
+  "name": "TV NIA 32\"",
+  "price": 767000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 7,
+  "img": "catalog/general_007_2.webp"
+ },
+ {
+  "id": "general-8-0",
+  "code": "1000343",
+  "name": "TV KALLEY 32” SMART ROKU HD",
+  "price": 867000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 8,
+  "img": "catalog/general_008_0.webp"
+ },
+ {
+  "id": "general-8-1",
+  "code": "1002756",
+  "name": "TELEVISOR 40\" CXN PREMIUM GOOGLE",
+  "price": 1083000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 8,
+  "img": "catalog/general_008_1.webp"
+ },
+ {
+  "id": "general-8-2",
+  "code": "1002112",
+  "name": "TV KALLEY GOOGLE TV 40\"",
+  "price": 1250000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 8,
+  "img": "catalog/general_008_2.webp"
+ },
+ {
+  "id": "general-9-0",
+  "code": "1002347",
+  "name": "TV NIA SMART 40\"",
+  "price": 1000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 9,
+  "img": "catalog/general_009_0.webp"
+ },
+ {
+  "id": "general-9-1",
+  "code": "1001996",
+  "name": "TELEVISOR 40\" SAMSUNG 40F600 FULL HD",
+  "price": 1500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 9,
+  "img": "catalog/general_009_1.webp"
+ },
+ {
+  "id": "general-9-2",
+  "code": "1001114",
+  "name": "TV KALLEY 43” FHD LED SMART TV GOOGLE",
+  "price": 1825000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 9,
+  "img": "catalog/general_009_2.webp"
+ },
+ {
+  "id": "general-10-0",
+  "code": "1002437",
+  "name": "TELEVISOR LG 43\"",
+  "price": 1783000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 10,
+  "img": "catalog/general_010_0.webp"
+ },
+ {
+  "id": "general-10-1",
+  "code": "1002435",
+  "name": "TELEVISOR SAMSUNG 43\"",
+  "price": 1967000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 10,
+  "img": "catalog/general_010_1.webp"
+ },
+ {
+  "id": "general-10-2",
+  "code": "1001119",
+  "name": "TV HISENS 43” SMART TV 43A6N",
+  "price": 1825000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 10,
+  "img": "catalog/general_010_2.webp"
+ },
+ {
+  "id": "general-11-0",
+  "code": "1002494",
+  "name": "TELEVISOR SMART KRONO 43\"",
+  "price": 1167000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 11,
+  "img": "catalog/general_011_0.webp"
+ },
+ {
+  "id": "general-11-1",
+  "code": "1002521",
+  "name": "TELEVISOR 50\" KALLEY GOOGLE TV 4K",
+  "price": 1967000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 11,
+  "img": "catalog/general_011_1.webp"
+ },
+ {
+  "id": "general-11-2",
+  "code": "1002211",
+  "name": "TELEVISOR 50\" SAMSUNG U8000",
+  "price": 2500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 11,
+  "img": "catalog/general_011_2.webp"
+ },
+ {
+  "id": "general-12-0",
+  "code": "1002426",
+  "name": "TELEVISOR 50\" KALLEY 4K ROKU",
+  "price": 1917000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 12,
+  "img": "catalog/general_012_0.webp"
+ },
+ {
+  "id": "general-12-1",
+  "code": "1002522",
+  "name": "TELEVISOR 55\" KALLEY GOOGLE TV 4K MAX",
+  "price": 2250000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 12,
+  "img": "catalog/general_012_1.webp"
+ },
+ {
+  "id": "general-12-2",
+  "code": "1002341",
+  "name": "TELEVISOR NIA 55\"",
+  "price": 2000000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 12,
+  "img": "catalog/general_012_2.webp"
+ },
+ {
+  "id": "general-13-0",
+  "code": "1002212",
+  "name": "TELEVISOR 55\" SAMSUNG QN55Q6FAA - 4K UHD",
+  "price": 2750000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 13,
+  "img": "catalog/general_013_0.webp"
+ },
+ {
+  "id": "general-13-1",
+  "code": "1002053",
+  "name": "VIDEO BEAM ANDROID Hy300",
+  "price": 263000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 13,
+  "img": "catalog/general_013_1.webp"
+ },
+ {
+  "id": "general-13-2",
+  "code": "1002054",
+  "name": "VIDEO BEAM GAMER",
+  "price": 400000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 13,
+  "img": "catalog/general_013_2.webp"
+ },
+ {
+  "id": "general-14-0",
+  "code": "1001467",
+  "name": "PROYECTOR ASTRONAUTA",
+  "price": 73000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 14,
+  "img": "catalog/general_014_0.webp"
+ },
+ {
+  "id": "general-14-1",
+  "code": "1002011",
+  "name": "TV STICK ANDROID PROGRAMADO CON",
+  "price": 145000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 14,
+  "img": "catalog/general_014_1.webp"
+ },
+ {
+  "id": "general-14-2",
+  "code": "1002214",
+  "name": "TV STICK WATCH ONN GOOGLE - 4K - MAGIS INTEGRADO",
+  "price": 325000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 14,
+  "img": "catalog/general_014_2.webp"
+ },
+ {
+  "id": "general-15-0",
+  "code": "1001682",
+  "name": "BASE DE PARED PARA CABINA DE SONIDO",
+  "price": 95000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 15,
+  "img": "catalog/general_015_0.webp"
+ },
+ {
+  "id": "general-15-1",
+  "code": "1001683",
+  "name": "BASE DE PARED PARA TELEVISOR -",
+  "price": 93000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 15,
+  "img": "catalog/general_015_1.webp"
+ },
+ {
+  "id": "general-15-2",
+  "code": "1001684",
+  "name": "BASE DE PARED PARA TELEVISOR -",
+  "price": 150000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 15,
+  "img": "catalog/general_015_2.webp"
+ },
+ {
+  "id": "general-16-0",
+  "code": "1001685",
+  "name": "BASE DE PARED PARA TELEVISOR AN400 HASTA 32\"",
+  "price": 43000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 16,
+  "img": "catalog/general_016_0.webp"
+ },
+ {
+  "id": "general-16-1",
+  "code": "1001686",
+  "name": "BASE DE PARED PARA TELEVISOR P6",
+  "price": 200000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 16,
+  "img": "catalog/general_016_1.webp"
+ },
+ {
+  "id": "general-16-2",
+  "code": "1001687",
+  "name": "BASE PARA TELEVISOR KALLEY FIJA",
+  "price": 25000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 16,
+  "img": "catalog/general_016_2.webp"
+ },
+ {
+  "id": "general-17-0",
+  "code": "1002546",
+  "name": "SMART GLASSES OPTICA FORTE",
+  "price": null,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 17,
+  "img": "catalog/general_017_0.webp"
+ },
+ {
+  "id": "general-19-0",
+  "code": "1002401",
+  "name": "CEL SAMSUNG A17 4G 256GB 8 RAM",
+  "price": 1175000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 19,
+  "img": "catalog/general_019_0.webp"
+ },
+ {
+  "id": "general-19-1",
+  "code": "1002143",
+  "name": "CEL SAMSUNG A17 5G 256GB 8 RAM",
+  "price": 1242000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 19,
+  "img": "catalog/general_019_1.webp"
+ },
+ {
+  "id": "general-19-2",
+  "code": "1002140",
+  "name": "SAMSUNG A07 128GB 4 RAM",
+  "price": 617000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 19,
+  "img": "catalog/general_019_2.webp"
+ },
+ {
+  "id": "general-20-0",
+  "code": "1002141",
+  "name": "CEL SAMSUNG A07 128GB + 6RAM",
+  "price": 695000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 20,
+  "img": "catalog/general_020_0.webp"
+ },
+ {
+  "id": "general-20-1",
+  "code": "1000141",
+  "name": "SAMSUNG GALAXY A26 256GB 5G",
+  "price": 1467000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 20,
+  "img": "catalog/general_020_1.webp"
+ },
+ {
+  "id": "general-20-2",
+  "code": "1001093",
+  "name": "SAMSUNG GALAXY A36 256GB 5G",
+  "price": 1917000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 20,
+  "img": "catalog/general_020_2.webp"
+ },
+ {
+  "id": "general-21-0",
+  "code": "1002400",
+  "name": "CEL SAMSUNG A07 64GB + 4RAM",
+  "price": 567000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 21,
+  "img": "catalog/general_021_0.webp"
+ },
+ {
+  "id": "general-21-1",
+  "code": "1001095",
+  "name": "CELULAR REDMI A5 128GB",
+  "price": 650000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 21,
+  "img": "catalog/general_021_1.webp"
+ },
+ {
+  "id": "general-21-2",
+  "code": "1002408",
+  "name": "CEL XIAOMI REDMI A5 4+64 GB",
+  "price": 483000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 21,
+  "img": "catalog/general_021_2.webp"
+ },
+ {
+  "id": "general-22-0",
+  "code": "1000099",
+  "name": "REDMI NOTE 14 256GB 8 RAM",
+  "price": 1152000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 22,
+  "img": "catalog/general_022_0.webp"
+ },
+ {
+  "id": "general-22-1",
+  "code": "1002410",
+  "name": "CEL REDMI NOTE 15 PRO 256GB 8+8 RAM",
+  "price": 1883000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 22,
+  "img": "catalog/general_022_1.webp"
+ },
+ {
+  "id": "general-22-2",
+  "code": "1002146",
+  "name": "REDMI 15C 128GB 4+4 RAM",
+  "price": 667000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 22,
+  "img": "catalog/general_022_2.webp"
+ },
+ {
+  "id": "general-23-0",
+  "code": "1002409",
+  "name": "CELULAR XIAOMI REDMI 15C 256GB 8 RAM",
+  "price": 820000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 23,
+  "img": "catalog/general_023_0.webp"
+ },
+ {
+  "id": "general-23-1",
+  "code": "1000148",
+  "name": "CELULAR XIAOMI REDMI 15 256GB 8 RAM",
+  "price": 983000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 23,
+  "img": "catalog/general_023_1.webp"
+ },
+ {
+  "id": "general-23-2",
+  "code": "1001599",
+  "name": "MOTO EDGE 60 FUSION 5G 256GB 8 RAM",
+  "price": 1692000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 23,
+  "img": "catalog/general_023_2.webp"
+ },
+ {
+  "id": "general-24-0",
+  "code": "1000104",
+  "name": "CELULAR MOTO G15 256GB 4RAM",
+  "price": 697000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 24,
+  "img": "catalog/general_024_0.webp"
+ },
+ {
+  "id": "general-24-1",
+  "code": "1002402",
+  "name": "CEL MOTO G05 128GB + 4GB",
+  "price": 533000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 24,
+  "img": "catalog/general_024_1.webp"
+ },
+ {
+  "id": "general-24-2",
+  "code": "1000143",
+  "name": "CEL MOTOROLA MOTO G35 5G 256GB 4 RAM",
+  "price": 917000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 24,
+  "img": "catalog/general_024_2.webp"
+ },
+ {
+  "id": "general-25-0",
+  "code": "1002403",
+  "name": "CEL MOTO G56 5G 256 GB + 8GB",
+  "price": 1175000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 25,
+  "img": "catalog/general_025_0.webp"
+ },
+ {
+  "id": "general-25-1",
+  "code": "1002414",
+  "name": "CEL HONOR 400 SMART 6+256GB",
+  "price": 1162000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 25,
+  "img": "catalog/general_025_1.webp"
+ },
+ {
+  "id": "general-25-2",
+  "code": "1002413",
+  "name": "CEL HONOR X9C 5G 8+256GB",
+  "price": 1575000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 25,
+  "img": "catalog/general_025_2.webp"
+ },
+ {
+  "id": "general-26-0",
+  "code": "1002412",
+  "name": "CEL HONOR X5C 4+128 GB",
+  "price": 633000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 26,
+  "img": "catalog/general_026_0.webp"
+ },
+ {
+  "id": "general-26-1",
+  "code": "1002406",
+  "name": "CEL INFINIX GT 30 256GB+8GB",
+  "price": 1525000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 26,
+  "img": "catalog/general_026_1.webp"
+ },
+ {
+  "id": "general-26-2",
+  "code": "1002407",
+  "name": "CEL INFINIX HOT 60I 5G 256GB+8GB",
+  "price": 965000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 26,
+  "img": "catalog/general_026_2.webp"
+ },
+ {
+  "id": "general-27-0",
+  "code": "1002405",
+  "name": "CEL TECNO SPARK 40 256GB+4GB",
+  "price": 817000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 27,
+  "img": "catalog/general_027_0.webp"
+ },
+ {
+  "id": "general-29-0",
+  "code": "1001668",
+  "name": "AURICULARES JBL WAVE BUDS",
+  "price": 463000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 29,
+  "img": "catalog/general_029_0.webp"
+ },
+ {
+  "id": "general-29-1",
+  "code": "1001667",
+  "name": "AURICULARES JBL TUNE 110",
+  "price": 61000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 29,
+  "img": "catalog/general_029_1.webp"
+ },
+ {
+  "id": "general-29-2",
+  "code": "1001671",
+  "name": "AURICULARES TIPO AIRPODS PRO",
+  "price": 105000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 29,
+  "img": "catalog/general_029_2.webp"
+ },
+ {
+  "id": "general-30-0",
+  "code": "1001675",
+  "name": "AURICULARES XIAOMI BUDS 6 PLAY",
+  "price": 115000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 30,
+  "img": "catalog/general_030_0.webp"
+ },
+ {
+  "id": "general-30-1",
+  "code": "1001663",
+  "name": "AURICULARES INALÁMBRICO",
+  "price": 196000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 30,
+  "img": "catalog/general_030_1.webp"
+ },
+ {
+  "id": "general-30-2",
+  "code": "1001669",
+  "name": "AURICULARES KALLEY CONDUCCIÓN OSEA",
+  "price": 191000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 30,
+  "img": "catalog/general_030_2.webp"
+ },
+ {
+  "id": "general-31-0",
+  "code": "1001672",
+  "name": "AURICULARES TIPO AIRPODS TERCERA GENERACION",
+  "price": 98000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 31,
+  "img": "catalog/general_031_0.webp"
+ },
+ {
+  "id": "general-31-1",
+  "code": "1002425",
+  "name": "AUDIFONOS JBL ENDURACER 3",
+  "price": 306000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 31,
+  "img": "catalog/general_031_1.webp"
+ },
+ {
+  "id": "general-31-2",
+  "code": "1001674",
+  "name": "AURICULARES XIAOMI BUDS 6 LITE",
+  "price": 200000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 31,
+  "img": "catalog/general_031_2.webp"
+ },
+ {
+  "id": "general-32-0",
+  "code": "1002130",
+  "name": "ARO DE LUZ 33CM CON TRIPODE",
+  "price": 83000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 32,
+  "img": "catalog/general_032_0.webp"
+ },
+ {
+  "id": "general-32-1",
+  "code": "1001638",
+  "name": "ARO DE LUZ 26CM CON TRIPODE",
+  "price": 68000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 32,
+  "img": "catalog/general_032_1.webp"
+ },
+ {
+  "id": "general-32-2",
+  "code": "1001710",
+  "name": "CAMARA DEPORTIVA NIA H9R",
+  "price": 575000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 32,
+  "img": "catalog/general_032_2.webp"
+ },
+ {
+  "id": "general-33-0",
+  "code": "1001709",
+  "name": "CAMARA DE SEGURIDAD TPLINK TAPO C200",
+  "price": 218000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 33,
+  "img": "catalog/general_033_0.webp"
+ },
+ {
+  "id": "general-33-1",
+  "code": "1001706",
+  "name": "CAMARA BOMBILLO 360° ROTACION",
+  "price": 75000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 33,
+  "img": "catalog/general_033_1.webp"
+ },
+ {
+  "id": "general-33-2",
+  "code": "1001708",
+  "name": "CAMARA DE SEGURIDAD TP-LINK 3MP",
+  "price": 357000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 33,
+  "img": "catalog/general_033_2.webp"
+ },
+ {
+  "id": "general-34-0",
+  "code": "1001940",
+  "name": "POWER BANK 10,000 MAH MAGNETICO SOFISTEK",
+  "price": 145000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 34,
+  "img": "catalog/general_034_0.webp"
+ },
+ {
+  "id": "general-34-1",
+  "code": "1001711",
+  "name": "CARGADOR BESTON CON PILAS AA Y AAA",
+  "price": 60000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 34,
+  "img": "catalog/general_034_1.webp"
+ },
+ {
+  "id": "general-34-2",
+  "code": "1002209",
+  "name": "POWER BANK 20.000 MAH ADATA",
+  "price": 225000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 34,
+  "img": "catalog/general_034_2.webp"
+ },
+ {
+  "id": "general-35-0",
+  "code": "1001951",
+  "name": "RELOJ SMART KALLEY REDONDO (NEGRO)",
+  "price": 511000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 35,
+  "img": "catalog/general_035_0.webp"
+ },
+ {
+  "id": "general-35-1",
+  "code": "1001953",
+  "name": "RELOJ T500",
+  "price": 35000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 35,
+  "img": "catalog/general_035_1.webp"
+ },
+ {
+  "id": "general-35-2",
+  "code": "1001949",
+  "name": "RELOJ SMART ECO",
+  "price": 43000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 35,
+  "img": "catalog/general_035_2.webp"
+ },
+ {
+  "id": "general-36-0",
+  "code": "1002210",
+  "name": "RELOJ XIAOMI WATCH 5 ACTIVE",
+  "price": 330000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 36,
+  "img": "catalog/general_036_0.webp"
+ },
+ {
+  "id": "general-36-1",
+  "code": "1001947",
+  "name": "RELOJ J&R ALTA GAMA DE DAMA REDONDO",
+  "price": 533000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 36,
+  "img": "catalog/general_036_1.webp"
+ },
+ {
+  "id": "general-36-2",
+  "code": "1001952",
+  "name": "RELOJ SMART KALLEY REDONDO (ROSA)",
+  "price": 318000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 36,
+  "img": "catalog/general_036_2.webp"
+ },
+ {
+  "id": "general-37-0",
+  "code": "1001950",
+  "name": "RELOJ SMART KALLEY CUADRADO - WATCH 2 - VARIOS COLORES",
+  "price": 239000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 37,
+  "img": "catalog/general_037_0.webp"
+ },
+ {
+  "id": "general-39-0",
+  "code": "1002520",
+  "name": "TABLETA GALAXY TAB A11+ (8GB/256GB)",
+  "price": 1315000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 39,
+  "img": "catalog/general_039_0.webp"
+ },
+ {
+  "id": "general-39-1",
+  "code": "1002184",
+  "name": "TABLETA LENOVO TAB ONE (4GB/128GB)",
+  "price": 798000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 39,
+  "img": "catalog/general_039_1.webp"
+ },
+ {
+  "id": "general-39-2",
+  "code": "1002185",
+  "name": "PORTATIL LENOVO IDEAPAD",
+  "price": 2298000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 39,
+  "img": "catalog/general_039_2.webp"
+ },
+ {
+  "id": "general-40-0",
+  "code": "1002516",
+  "name": "PORTATIL LENOVO IDEAPAD SLIM 3 15IRH10",
+  "price": 3533000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 40,
+  "img": "catalog/general_040_0.webp"
+ },
+ {
+  "id": "general-40-1",
+  "code": "1002518",
+  "name": "AIO HP 24-CR0332LA INTEL CORE",
+  "price": 2782000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 40,
+  "img": "catalog/general_040_1.webp"
+ },
+ {
+  "id": "general-40-2",
+  "code": "1002196",
+  "name": "INTEL CORE I5/ESCRITORIO",
+  "price": 2798000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 40,
+  "img": "catalog/general_040_2.webp"
+ },
+ {
+  "id": "general-41-0",
+  "code": "1002198",
+  "name": "IMPRESORA INALAMBRICA ECO TANK L1250",
+  "price": 1048000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 41,
+  "img": "catalog/general_041_0.webp"
+ },
+ {
+  "id": "general-41-1",
+  "code": "1002519",
+  "name": "IMPRESORA MULTIFUNCIONAL EPSON",
+  "price": 1288000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 41,
+  "img": "catalog/general_041_1.webp"
+ },
+ {
+  "id": "general-41-2",
+  "code": "1002416",
+  "name": "IMPRESORA EPSON MULTIFUNCIONAL",
+  "price": 1965000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 41,
+  "img": "catalog/general_041_2.webp"
+ },
+ {
+  "id": "general-42-0",
+  "code": "1001985",
+  "name": "TECLADO + MOUSE INALÁMBRICO K90",
+  "price": 75000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 42,
+  "img": "catalog/general_042_0.webp"
+ },
+ {
+  "id": "general-42-1",
+  "code": "1001986",
+  "name": "RECARGABLE KEYBOARD - TECLADO MINI",
+  "price": 30000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 42,
+  "img": "catalog/general_042_1.webp"
+ },
+ {
+  "id": "general-42-2",
+  "code": "1001987",
+  "name": "TECLADO CABLE USB BT-T017",
+  "price": 23000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 42,
+  "img": "catalog/general_042_2.webp"
+ },
+ {
+  "id": "general-44-0",
+  "code": "1001738",
+  "name": "CONSOLA MP5 R36H",
+  "price": 388000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 44,
+  "img": "catalog/general_044_0.webp"
+ },
+ {
+  "id": "general-44-1",
+  "code": "1001739",
+  "name": "CONSOLA MP5 XF 43",
+  "price": 463000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 44,
+  "img": "catalog/general_044_1.webp"
+ },
+ {
+  "id": "general-44-2",
+  "code": "1001740",
+  "name": "CONSOLA R36S",
+  "price": 420000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 44,
+  "img": "catalog/general_044_2.webp"
+ },
+ {
+  "id": "general-45-0",
+  "code": "1000135",
+  "name": "PLAY STATION 5 SLIM 1TB DIGITAL 1 CONTROL",
+  "price": 4363000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 45,
+  "img": "catalog/general_045_0.webp"
+ },
+ {
+  "id": "general-45-1",
+  "code": "1002424",
+  "name": "CONSOLA TIPO PLAY 1 - P3",
+  "price": 88000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 45,
+  "img": "catalog/general_045_1.webp"
+ },
+ {
+  "id": "general-45-2",
+  "code": "1001737",
+  "name": "CONSOLA MP5 M22 P",
+  "price": 463000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 45,
+  "img": "catalog/general_045_2.webp"
+ },
+ {
+  "id": "general-46-0",
+  "code": "1001735",
+  "name": "CONSOLA DE VIDEO JUEGOS MINI TV",
+  "price": 230000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 46,
+  "img": "catalog/general_046_0.webp"
+ },
+ {
+  "id": "general-48-0",
+  "code": "1001069",
+  "name": "CABINA ACTIVA CABI8PMXZ 480W",
+  "price": 603000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 48,
+  "img": "catalog/general_048_0.webp"
+ },
+ {
+  "id": "general-48-1",
+  "code": "1001076",
+  "name": "CABINA MAXLIN CABI15PMXPRO2 6400W",
+  "price": 2570000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 48,
+  "img": "catalog/general_048_1.webp"
+ },
+ {
+  "id": "general-48-2",
+  "code": "1002217",
+  "name": "PARLANTE SOFISTECK TORRE TIPO SONY 618",
+  "price": 817000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 48,
+  "img": "catalog/general_048_2.webp"
+ },
+ {
+  "id": "general-49-0",
+  "code": "1002218",
+  "name": "PARLANTE SOFISTECK TORRE TIPO SONY 618",
+  "price": 1317000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 49,
+  "img": "catalog/general_049_0.webp"
+ },
+ {
+  "id": "general-49-1",
+  "code": "1000040",
+  "name": "PARLANTE KALLEY K-BDK8W LED",
+  "price": 450000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 49,
+  "img": "catalog/general_049_1.webp"
+ },
+ {
+  "id": "general-49-2",
+  "code": "1001074",
+  "name": "CABINA DE SONIDO ACTIVA CABI15PMXK 2400W",
+  "price": 1310000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 49,
+  "img": "catalog/general_049_2.webp"
+ },
+ {
+  "id": "general-50-0",
+  "code": "1002092",
+  "name": "CABINA SONIDO MAXLIN 15\" 960W",
+  "price": 787000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 50,
+  "img": "catalog/general_050_0.webp"
+ },
+ {
+  "id": "general-50-1",
+  "code": "1002116",
+  "name": "CABINA MAXLIN 12\" RECARGABLE",
+  "price": 990000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 50,
+  "img": "catalog/general_050_1.webp"
+ },
+ {
+  "id": "general-50-2",
+  "code": "1002114",
+  "name": "CABINA JEXPA 8\" JX-25",
+  "price": 463000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 50,
+  "img": "catalog/general_050_2.webp"
+ },
+ {
+  "id": "general-51-0",
+  "code": "1001073",
+  "name": "CABINA DE SONIDO ACTIVA",
+  "price": 851000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 51,
+  "img": "catalog/general_051_0.webp"
+ },
+ {
+  "id": "general-51-1",
+  "code": "1001690",
+  "name": "CABINA JEXPA TIPO BOSE 6.5\"",
+  "price": 300000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 51,
+  "img": "catalog/general_051_1.webp"
+ },
+ {
+  "id": "general-51-2",
+  "code": "1001071",
+  "name": "CABINA ACTIVA CABI12PMXZ 1200W",
+  "price": 746000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 51,
+  "img": "catalog/general_051_2.webp"
+ },
+ {
+  "id": "general-52-0",
+  "code": "1001075",
+  "name": "CABINA MAXLIN CABI15PMX PRO 4800W",
+  "price": 2106000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 52,
+  "img": "catalog/general_052_0.webp"
+ },
+ {
+  "id": "general-52-1",
+  "code": "1002500",
+  "name": "NUEVA TORRE MAXLIN TIPO SONY DOBLE 10\"",
+  "price": 797000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 52,
+  "img": "catalog/general_052_1.webp"
+ },
+ {
+  "id": "general-52-2",
+  "code": "1002501",
+  "name": "NUEVA TORRE MAXLIN TIPO SONY DOBLE 12\"",
+  "price": 973000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 52,
+  "img": "catalog/general_052_2.webp"
+ },
+ {
+  "id": "general-53-0",
+  "code": "1002502",
+  "name": "NUEVA TORRE MAXLIN TIPO SONY DOBLE 8\"",
+  "price": 716000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 53,
+  "img": "catalog/general_053_0.webp"
+ },
+ {
+  "id": "general-53-1",
+  "code": "1001905",
+  "name": "PARLANTE JBL XTREME 4 NEGRO",
+  "price": 2750000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 53,
+  "img": "catalog/general_053_1.webp"
+ },
+ {
+  "id": "general-53-2",
+  "code": "1001982",
+  "name": "TEATRO J&R 2,1 CON LUCES",
+  "price": 533000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 53,
+  "img": "catalog/general_053_2.webp"
+ },
+ {
+  "id": "general-54-0",
+  "code": "1001904",
+  "name": "PARLANTE JBL WIND 3",
+  "price": 438000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 54,
+  "img": "catalog/general_054_0.webp"
+ },
+ {
+  "id": "general-54-1",
+  "code": "1001894",
+  "name": "PARLANTE BLUETOOTH 933",
+  "price": 44000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 54,
+  "img": "catalog/general_054_1.webp"
+ },
+ {
+  "id": "general-54-2",
+  "code": "1001915",
+  "name": "PARLANTE UNITEC CUADRADO",
+  "price": 225000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 54,
+  "img": "catalog/general_054_2.webp"
+ },
+ {
+  "id": "general-55-0",
+  "code": "1001910",
+  "name": "PARLANTE NIA RAPERO 1125",
+  "price": 400000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 55,
+  "img": "catalog/general_055_0.webp"
+ },
+ {
+  "id": "general-55-1",
+  "code": "1001896",
+  "name": "PARLANTE INALAMBRICO KALLEY 16N",
+  "price": 263000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 55,
+  "img": "catalog/general_055_1.webp"
+ },
+ {
+  "id": "general-55-2",
+  "code": "1001889",
+  "name": "PARLANTE 113",
+  "price": 63000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 55,
+  "img": "catalog/general_055_2.webp"
+ },
+ {
+  "id": "general-56-0",
+  "code": "1001912",
+  "name": "PARLANTE SOONBOX S6100",
+  "price": 155000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 56,
+  "img": "catalog/general_056_0.webp"
+ },
+ {
+  "id": "general-56-1",
+  "code": "1001893",
+  "name": "PARLANTE BLUETOOTH 913",
+  "price": 48000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 56,
+  "img": "catalog/general_056_1.webp"
+ },
+ {
+  "id": "general-56-2",
+  "code": "1001899",
+  "name": "PARLANTE JBL CHARGE 6",
+  "price": 1586000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 56,
+  "img": "catalog/general_056_2.webp"
+ },
+ {
+  "id": "general-57-0",
+  "code": "1001907",
+  "name": "PARLANTE LG XBOOM GO",
+  "price": 1463000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 57,
+  "img": "catalog/general_057_0.webp"
+ },
+ {
+  "id": "general-57-1",
+  "code": "1001890",
+  "name": "PARLANTE B&L ACUA 7",
+  "price": 700000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 57,
+  "img": "catalog/general_057_1.webp"
+ },
+ {
+  "id": "general-57-2",
+  "code": "1001901",
+  "name": "PARLANTE FLIP 7 JBL",
+  "price": 1100000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 57,
+  "img": "catalog/general_057_2.webp"
+ },
+ {
+  "id": "general-58-0",
+  "code": "1002215",
+  "name": "PARLANTE BLUETOOTH 319",
+  "price": 25000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 58,
+  "img": "catalog/general_058_0.webp"
+ },
+ {
+  "id": "general-58-1",
+  "code": "1001906",
+  "name": "PARLANTE JEXPA JX-125",
+  "price": 93000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 58,
+  "img": "catalog/general_058_1.webp"
+ },
+ {
+  "id": "general-58-2",
+  "code": "1001916",
+  "name": "PARLANTE XIAOMI POCKET 5W",
+  "price": 203000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 58,
+  "img": "catalog/general_058_2.webp"
+ },
+ {
+  "id": "general-59-0",
+  "code": "1001892",
+  "name": "PARLANTE BLUETOOTH 811",
+  "price": 44000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 59,
+  "img": "catalog/general_059_0.webp"
+ },
+ {
+  "id": "general-59-1",
+  "code": "1001902",
+  "name": "PARLANTE JBL GO 4",
+  "price": 390000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 59,
+  "img": "catalog/general_059_1.webp"
+ },
+ {
+  "id": "general-59-2",
+  "code": "1001983",
+  "name": "TEATRO RAM AEW 201",
+  "price": 358000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 59,
+  "img": "catalog/general_059_2.webp"
+ },
+ {
+  "id": "general-60-0",
+  "code": "1001679",
+  "name": "BARRA SAMSUNG",
+  "price": 500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 60,
+  "img": "catalog/general_060_0.webp"
+ },
+ {
+  "id": "general-60-1",
+  "code": "1001678",
+  "name": "BARRA DE SONIDO VISIVO + BAJO",
+  "price": 500000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 60,
+  "img": "catalog/general_060_1.webp"
+ },
+ {
+  "id": "general-60-2",
+  "code": "1002390",
+  "name": "PARLANTE ONOFF ED-837 Rp2207",
+  "price": 482000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 60,
+  "img": "catalog/general_060_2.webp"
+ },
+ {
+  "id": "general-61-0",
+  "code": "1002552",
+  "name": "PARLANTE TIPO BOSE SOFISTEK PRO 2",
+  "price": 542000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 61,
+  "img": "catalog/general_061_0.webp"
+ },
+ {
+  "id": "general-61-1",
+  "code": "1002553",
+  "name": "PARLANTE TIPO BOSE SOFISTEK PRO1",
+  "price": 659000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 61,
+  "img": "catalog/general_061_1.webp"
+ },
+ {
+  "id": "general-61-2",
+  "code": "1002006",
+  "name": "TRIPODE MAXLIN PARA CABINA Mx500",
+  "price": 51000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 61,
+  "img": "catalog/general_061_2.webp"
+ },
+ {
+  "id": "general-62-0",
+  "code": "1002007",
+  "name": "TRIPODE MAXLIN REFORZADO PARA",
+  "price": 68000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 62,
+  "img": "catalog/general_062_0.webp"
+ },
+ {
+  "id": "general-62-1",
+  "code": "1001942",
+  "name": "PREGONERO FOX TECH CON MICROFONO",
+  "price": 105000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 62,
+  "img": "catalog/general_062_1.webp"
+ },
+ {
+  "id": "general-62-2",
+  "code": "1001748",
+  "name": "DIADEMA GAMER CAMUFLADA",
+  "price": 188000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 62,
+  "img": "catalog/general_062_2.webp"
+ },
+ {
+  "id": "general-63-0",
+  "code": "1001749",
+  "name": "DIADEMA JBL 520BT",
+  "price": 376000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 63,
+  "img": "catalog/general_063_0.webp"
+ },
+ {
+  "id": "general-63-1",
+  "code": "1002081",
+  "name": "DIADEMA P9 INALAMBRICA BLUETOOTH",
+  "price": 38000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 63,
+  "img": "catalog/general_063_1.webp"
+ },
+ {
+  "id": "general-63-2",
+  "code": "1001753",
+  "name": "DIADEMA NIA BLUETOOTH REF Q8-851S",
+  "price": 48000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 63,
+  "img": "catalog/general_063_2.webp"
+ },
+ {
+  "id": "general-64-0",
+  "code": "1001751",
+  "name": "DIADEMA KALLEY BLUETOOTH",
+  "price": 150000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 64,
+  "img": "catalog/general_064_0.webp"
+ },
+ {
+  "id": "general-64-1",
+  "code": "1001858",
+  "name": "MEGAFONO MAXLIN",
+  "price": 101000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 64,
+  "img": "catalog/general_064_1.webp"
+ },
+ {
+  "id": "general-64-2",
+  "code": "1001859",
+  "name": "MEGAFONO PANEL SOLAR 680",
+  "price": 100000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 64,
+  "img": "catalog/general_064_2.webp"
+ },
+ {
+  "id": "general-65-0",
+  "code": "1001857",
+  "name": "MEGAFONO CON BLUETOOTH 268",
+  "price": 63000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 65,
+  "img": "catalog/general_065_0.webp"
+ },
+ {
+  "id": "general-67-0",
+  "code": "1000030",
+  "name": "NEVERA MABE NO FROST 267L 2P BRUTOS INOX",
+  "price": 2698000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 67,
+  "img": "catalog/general_067_0.webp"
+ },
+ {
+  "id": "general-67-1",
+  "code": "1000123",
+  "name": "NEVERA MABE CONVENCIONAL 205L BRUTOS",
+  "price": 1750000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 67,
+  "img": "catalog/general_067_1.webp"
+ },
+ {
+  "id": "general-67-2",
+  "code": "1000029",
+  "name": "NEVERA MABE NO FROST 247L",
+  "price": 2483000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 67,
+  "img": "catalog/general_067_2.webp"
+ },
+ {
+  "id": "general-68-0",
+  "code": "1000028",
+  "name": "LITROS INVERTER MANIJA",
+  "price": 2493000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 68,
+  "img": "catalog/general_068_0.webp"
+ },
+ {
+  "id": "general-68-1",
+  "code": "1001042",
+  "name": "NEVERA HACEB AUSTRIA 220 LT",
+  "price": 1960000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 68,
+  "img": "catalog/general_068_1.webp"
+ },
+ {
+  "id": "general-68-2",
+  "code": "1001042",
+  "name": "NEVERA HACEB FROST 220 LITROS",
+  "price": 1833000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 68,
+  "img": "catalog/general_068_2.webp",
+  "fullPage": true
+ },
+ {
+  "id": "general-68-3",
+  "code": "1001044",
+  "name": "LITROS MANIJA INTEGRADA TITANIO",
+  "price": 2787000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 68,
+  "img": "catalog/general_068_3.webp"
+ },
+ {
+  "id": "general-69-0",
+  "code": "1002121",
+  "name": "LAVADORA KALLEY 10 KG",
+  "price": 1467000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 69,
+  "img": "catalog/general_069_0.webp"
+ },
+ {
+  "id": "general-69-1",
+  "code": "1002527",
+  "name": "LAVADORA SAMSUNG CS 15Kg",
+  "price": 2565000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 69,
+  "img": "catalog/general_069_1.webp"
+ },
+ {
+  "id": "general-69-2",
+  "code": "1002531",
+  "name": "LAVADORA SIMPLICITY WASHER",
+  "price": 816000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 69,
+  "img": "catalog/general_069_2.webp"
+ },
+ {
+  "id": "general-70-0",
+  "code": "1001036",
+  "name": "LAVADORA ELECTROLUX SEMIAUTOMATICA",
+  "price": 820000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 70,
+  "img": "catalog/general_070_0.webp"
+ },
+ {
+  "id": "general-70-1",
+  "code": "1000017",
+  "name": "LAVADORA HACEB SEMI AUTOMATICA",
+  "price": 1004000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 70,
+  "img": "catalog/general_070_1.webp"
+ },
+ {
+  "id": "general-70-2",
+  "code": "1001033",
+  "name": "LAVADORA HACEB DIGITAL 11KG",
+  "price": 1863000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 70,
+  "img": "catalog/general_070_2.webp"
+ },
+ {
+  "id": "general-71-0",
+  "code": "1000019",
+  "name": "LAVADORA MABE SEMIAUTOMATICA DOBLE TINA 13 KG",
+  "price": 1385000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 71,
+  "img": "catalog/general_071_0.webp"
+ },
+ {
+  "id": "general-71-1",
+  "code": "1000018",
+  "name": "LAVADORA MABE SEMIAUTOMATICA",
+  "price": 998000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 71,
+  "img": "catalog/general_071_1.webp"
+ },
+ {
+  "id": "general-71-2",
+  "code": "1001035",
+  "name": "LAVADORA LG SEMI AUTOMATICA 8KG",
+  "price": 1365000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 71,
+  "img": "catalog/general_071_2.webp"
+ },
+ {
+  "id": "general-72-0",
+  "code": "1001032",
+  "name": "LAVADORA LG DE 19KG INVERTER",
+  "price": 2825000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 72,
+  "img": "catalog/general_072_0.webp"
+ },
+ {
+  "id": "general-72-1",
+  "code": "1000373",
+  "name": "LAVADORA LG DE 13KG INVERTER",
+  "price": 2217000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 72,
+  "img": "catalog/general_072_1.webp"
+ },
+ {
+  "id": "general-72-2",
+  "code": "1001031",
+  "name": "LAVADORA LG DE 18KG INVERTER",
+  "price": 2750000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 72,
+  "img": "catalog/general_072_2.webp"
+ },
+ {
+  "id": "general-73-0",
+  "code": "1002528",
+  "name": "LAVADORA WHIRLPOOL CS 10Kg",
+  "price": 1783000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 73,
+  "img": "catalog/general_073_0.webp"
+ },
+ {
+  "id": "general-73-1",
+  "code": "1002542",
+  "name": "COCINETA 2 PUESTOS GAS PROPANO",
+  "price": 153000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 73,
+  "img": "catalog/general_073_1.webp"
+ },
+ {
+  "id": "general-73-2",
+  "code": "1002117",
+  "name": "COCINETA 2 PUESTOS GAS NATURAL (RED)",
+  "price": 153000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 73,
+  "img": "catalog/general_073_2.webp"
+ },
+ {
+  "id": "general-74-0",
+  "code": "1002118",
+  "name": "COCINETA ELECTRICA 2 PUESTOS",
+  "price": 262000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 74,
+  "img": "catalog/general_074_0.webp"
+ },
+ {
+  "id": "general-74-1",
+  "code": "1002119",
+  "name": "ESTUFA DE MESA AVELLANA T GAS",
+  "price": 475000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 74,
+  "img": "catalog/general_074_1.webp",
+  "codes": [
+   "1002119",
+   "1002120"
+  ]
+ },
+ {
+  "id": "general-75-0",
+  "code": "1002538",
+  "name": "ESTUFA DE EMPOTRAR INOX",
+  "price": 963000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 75,
+  "img": "catalog/general_075_0.webp",
+  "codes": [
+   "1002538",
+   "1002537"
+  ]
+ },
+ {
+  "id": "general-75-2",
+  "code": "1002534",
+  "name": "ESTUFA DE EMPOTRAR INOX 60x43",
+  "price": 595000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 75,
+  "img": "catalog/general_075_2.webp"
+ },
+ {
+  "id": "general-76-0",
+  "code": "1002533",
+  "name": "ESTUFA DE EMPOTRAR INOX 60x43 CM",
+  "price": 595000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 76,
+  "img": "catalog/general_076_0.webp"
+ },
+ {
+  "id": "general-76-1",
+  "code": "1002536",
+  "name": "ESTUFA DE EMPOTRAR CRISTAL TA DE",
+  "price": 1269000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 76,
+  "img": "catalog/general_076_1.webp"
+ },
+ {
+  "id": "general-76-2",
+  "code": "1002535",
+  "name": "ESTUFA DE EMPOTRAR CRISTAL TA DE",
+  "price": 1331000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 76,
+  "img": "catalog/general_076_2.webp"
+ },
+ {
+  "id": "general-77-0",
+  "code": "1002543",
+  "name": "ESTUFA ROMERO REFLEX 50 CMS GAS NATURAL (RED)",
+  "price": 1421000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 77,
+  "img": "catalog/general_077_0.webp"
+ },
+ {
+  "id": "general-77-1",
+  "code": "1000015",
+  "name": "ESTUFA ROMERO TORRE 50 CMS GAS",
+  "price": 1462000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 77,
+  "img": "catalog/general_077_1.webp"
+ },
+ {
+  "id": "general-77-2",
+  "code": "1002545",
+  "name": "ESTUFA ROMERO GABINETE TORRE",
+  "price": 1097000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 77,
+  "img": "catalog/general_077_2.webp"
+ },
+ {
+  "id": "general-78-0",
+  "code": "1002544",
+  "name": "ESTUFA ROMERO GABINETE TORRE",
+  "price": 1097000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 78,
+  "img": "catalog/general_078_0.webp"
+ },
+ {
+  "id": "general-78-1",
+  "code": "1000006",
+  "name": "ESTUFA ROMERO REFLEX 50 CMS GAS",
+  "price": 1421000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 78,
+  "img": "catalog/general_078_1.webp"
+ },
+ {
+  "id": "general-78-2",
+  "code": "1002541",
+  "name": "ESTUFA ROMERO TORRE 50 CMS GAS",
+  "price": 1129000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 78,
+  "img": "catalog/general_078_2.webp"
+ },
+ {
+  "id": "general-79-0",
+  "code": "1001656",
+  "name": "ASPIRADORA KALLEY MAGIC DUO",
+  "price": 175000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 79,
+  "img": "catalog/general_079_0.webp"
+ },
+ {
+  "id": "general-79-1",
+  "code": "1001655",
+  "name": "ASPIRADORA KALLEY CIKLON",
+  "price": 366000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 79,
+  "img": "catalog/general_079_1.webp"
+ },
+ {
+  "id": "general-79-2",
+  "code": "1001654",
+  "name": "ASPIRADORA ELECTROLUX SMART PISO",
+  "price": 533000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 79,
+  "img": "catalog/general_079_2.webp"
+ },
+ {
+  "id": "general-80-0",
+  "code": "1001658",
+  "name": "ASPIRADORA ROBOTICA",
+  "price": 66000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 80,
+  "img": "catalog/general_080_0.webp"
+ },
+ {
+  "id": "general-80-1",
+  "code": "1002133",
+  "name": "PLANCHA DE ROPA KALLEY VERTICAL",
+  "price": 205000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 80,
+  "img": "catalog/general_080_1.webp"
+ },
+ {
+  "id": "general-80-2",
+  "code": "1002131",
+  "name": "PLACHA DE ROPA VAPOR OSTER",
+  "price": 88000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 80,
+  "img": "catalog/general_080_2.webp"
+ },
+ {
+  "id": "general-81-0",
+  "code": "1002132",
+  "name": "PLANCHA DE ROPA KALLEY SECA - PLASTICA",
+  "price": 61000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 81,
+  "img": "catalog/general_081_0.webp"
+ },
+ {
+  "id": "general-81-1",
+  "code": "1001755",
+  "name": "DISPENSADOR DE AGUA VISIVO CON NEVERA",
+  "price": 708000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 81,
+  "img": "catalog/general_081_1.webp"
+ },
+ {
+  "id": "general-81-2",
+  "code": "1001754",
+  "name": "DISPENSADOR DE AGUA VISIVO CON GABINETE",
+  "price": 609000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 81,
+  "img": "catalog/general_081_2.webp"
+ },
+ {
+  "id": "general-83-0",
+  "code": "1001777",
+  "name": "FREIDORA KALLEY DE 3.5 LITROS",
+  "price": 349000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 83,
+  "img": "catalog/general_083_0.webp"
+ },
+ {
+  "id": "general-83-1",
+  "code": "1001887",
+  "name": "OLLA MULTIFUNCIONAL UNIVERSAL 6 LITROS",
+  "price": 616000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 83,
+  "img": "catalog/general_083_1.webp"
+ },
+ {
+  "id": "general-83-2",
+  "code": "1001052",
+  "name": "OLLA MULTIFUNCIONAL KALLEY 5.5 LT",
+  "price": 480000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 83,
+  "img": "catalog/general_083_2.webp"
+ },
+ {
+  "id": "general-84-0",
+  "code": "1000031",
+  "name": "FREIDORA 4.5L K-MAF45 KALLEY",
+  "price": 351000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 84,
+  "img": "catalog/general_084_0.webp"
+ },
+ {
+  "id": "general-84-1",
+  "code": "1001776",
+  "name": "FREIDORA KALLEY 6,3 LITROS",
+  "price": 446000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 84,
+  "img": "catalog/general_084_1.webp"
+ },
+ {
+  "id": "general-84-2",
+  "code": "1001780",
+  "name": "FREIDORA OSTER 3.8 LITROS",
+  "price": 334000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 84,
+  "img": "catalog/general_084_2.webp"
+ },
+ {
+  "id": "general-85-0",
+  "code": "1001885",
+  "name": "OLLA MULTIFUNCIONAL IMUSA PRO 5 LITROS",
+  "price": 875000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 85,
+  "img": "catalog/general_085_0.webp"
+ },
+ {
+  "id": "general-85-1",
+  "code": "1000032",
+  "name": "FREIDORA 3.2L IMUSA",
+  "price": 336000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 85,
+  "img": "catalog/general_085_1.webp"
+ },
+ {
+  "id": "general-85-2",
+  "code": "1002096",
+  "name": "FREIDORA NIA 4.5 LTS DIGITAL",
+  "price": 220000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 85,
+  "img": "catalog/general_085_2.webp"
+ },
+ {
+  "id": "general-86-0",
+  "code": "1002353",
+  "name": "FREIDORA DE 6L DIGITAL (INCLUYE",
+  "price": 450000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 86,
+  "img": "catalog/general_086_0.webp"
+ },
+ {
+  "id": "general-86-1",
+  "code": "1002354",
+  "name": "FREIDORA) (INCLUYE SARTEN CON TAPA)",
+  "price": 770000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 86,
+  "img": "catalog/general_086_1.webp"
+ },
+ {
+  "id": "general-86-2",
+  "code": "1002364",
+  "name": "OLLA ARROCERA 1 LT ON OFF CON",
+  "price": 160000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 86,
+  "img": "catalog/general_086_2.webp"
+ },
+ {
+  "id": "general-87-0",
+  "code": "1002365",
+  "name": "OLLA ARROCERA 1,8 LT ON OFF CON VAPORERA",
+  "price": 204000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 87,
+  "img": "catalog/general_087_0.webp"
+ },
+ {
+  "id": "general-87-1",
+  "code": "1001062",
+  "name": "OLLA ARROCERA KALLEY 10 TZ 1.8 LB",
+  "price": 212000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 87,
+  "img": "catalog/general_087_1.webp"
+ },
+ {
+  "id": "general-87-2",
+  "code": "1001640",
+  "name": "ARROCERA DKASA HERMETICA 1 LIBRA",
+  "price": 168000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 87,
+  "img": "catalog/general_087_2.webp"
+ },
+ {
+  "id": "general-87-3",
+  "code": "1001641",
+  "name": "ARROCERA DKASA HERMETICA 2 LIBRAS",
+  "price": 219000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 87,
+  "img": "catalog/general_087_3.webp"
+ },
+ {
+  "id": "general-88-0",
+  "code": "1000074",
+  "name": "OLLA ARROCERA KALLEY 5TZ 1.4 LB",
+  "price": 137000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 88,
+  "img": "catalog/general_088_0.webp"
+ },
+ {
+  "id": "general-88-1",
+  "code": "1001650",
+  "name": "ARROCERA OSTER 14 TAZAS CON VAPORERA",
+  "price": 224000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 88,
+  "img": "catalog/general_088_1.webp"
+ },
+ {
+  "id": "general-88-2",
+  "code": "1001868",
+  "name": "MICROONDAS VISIVO 20 LITROS NEGRO",
+  "price": 436000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 88,
+  "img": "catalog/general_088_2.webp"
+ },
+ {
+  "id": "general-89-0",
+  "code": "1002508",
+  "name": "HORNO TOSTADOR KALLEY 30 LITROS",
+  "price": 658000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 89,
+  "img": "catalog/general_089_0.webp"
+ },
+ {
+  "id": "general-89-1",
+  "code": "1002509",
+  "name": "HORNO TOSTADOR KALLEY 46 LITROS",
+  "price": 720000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 89,
+  "img": "catalog/general_089_1.webp"
+ },
+ {
+  "id": "general-89-2",
+  "code": "1002510",
+  "name": "HORNO TOSTADOR KALLEY 9 LITROS",
+  "price": 210000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 89,
+  "img": "catalog/general_089_2.webp"
+ },
+ {
+  "id": "general-90-0",
+  "code": "1001866",
+  "name": "MICROONDAS KALLEY 20 LITROS NEGRO BORDE NEGRO",
+  "price": 484000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 90,
+  "img": "catalog/general_090_0.webp"
+ },
+ {
+  "id": "general-90-1",
+  "code": "1001867",
+  "name": "MICROONDAS KALLEY 31 LITROS NEGRO",
+  "price": 704000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 90,
+  "img": "catalog/general_090_1.webp"
+ },
+ {
+  "id": "general-90-2",
+  "code": "1002507",
+  "name": "HORNO TOSTADOR KALLEY 18 LITROS",
+  "price": 402000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 90,
+  "img": "catalog/general_090_2.webp"
+ },
+ {
+  "id": "general-91-0",
+  "code": "1000369",
+  "name": "HORNO MICROONDAS HACEB 0.7 AZAFRAN 20 LT",
+  "price": 610000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 91,
+  "img": "catalog/general_091_0.webp"
+ },
+ {
+  "id": "general-91-1",
+  "code": "1002371",
+  "name": "PLANCHA ASADORA Rp2226",
+  "price": 258000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 91,
+  "img": "catalog/general_091_1.webp"
+ },
+ {
+  "id": "general-91-2",
+  "code": "1002369",
+  "name": "SANDUCHERA PLATOS INTERCAMBIABLES",
+  "price": 206000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 91,
+  "img": "catalog/general_091_2.webp"
+ },
+ {
+  "id": "general-92-0",
+  "code": "1002368",
+  "name": "SANDUCHERA BASICA Rp2343",
+  "price": 92000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 92,
+  "img": "catalog/general_092_0.webp"
+ },
+ {
+  "id": "general-92-1",
+  "code": "1001962",
+  "name": "SANDUCHERA KALLEY 3 EN 1",
+  "price": 178000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 92,
+  "img": "catalog/general_092_1.webp"
+ },
+ {
+  "id": "general-92-2",
+  "code": "1001963",
+  "name": "SANDUCHERA KALLEY MICKEY MOUSE NEGRA",
+  "price": 139000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 92,
+  "img": "catalog/general_092_2.webp"
+ },
+ {
+  "id": "general-93-0",
+  "code": "1001064",
+  "name": "SANDUCHERA PANINI KALLEY",
+  "price": 156000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 93,
+  "img": "catalog/general_093_0.webp"
+ },
+ {
+  "id": "general-93-1",
+  "code": "1002367",
+  "name": "WAFLERA ON OFF Rp1950",
+  "price": 163000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 93,
+  "img": "catalog/general_093_1.webp"
+ },
+ {
+  "id": "general-93-2",
+  "code": "1002370",
+  "name": "DONA MAKER Rp2177",
+  "price": 150000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 93,
+  "img": "catalog/general_093_2.webp"
+ },
+ {
+  "id": "general-94-0",
+  "code": "1001652",
+  "name": "ASADOR GRILL TIPO SANDUCHERA KALLEY",
+  "price": 238000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 94,
+  "img": "catalog/general_094_0.webp"
+ },
+ {
+  "id": "general-94-1",
+  "code": "1001651",
+  "name": "ASADOR GRILL TIPO PANINI DKASA",
+  "price": 156000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 94,
+  "img": "catalog/general_094_1.webp"
+ },
+ {
+  "id": "general-94-2",
+  "code": "1002005",
+  "name": "TOSTADOR DE PAN KALLEY",
+  "price": 111000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 94,
+  "img": "catalog/general_094_2.webp"
+ },
+ {
+  "id": "general-95-0",
+  "code": "1002134",
+  "name": "PICATODO IMUSA 123",
+  "price": 297000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 95,
+  "img": "catalog/general_095_0.webp"
+ },
+ {
+  "id": "general-95-1",
+  "code": "1002366",
+  "name": "PICATODO NEGRO ON OFF Rp1324",
+  "price": 104000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 95,
+  "img": "catalog/general_095_1.webp"
+ },
+ {
+  "id": "general-95-2",
+  "code": "1001943",
+  "name": "PROCESADOR DE ALIMENTOS",
+  "price": 116000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 95,
+  "img": "catalog/general_095_2.webp"
+ },
+ {
+  "id": "general-96-0",
+  "code": "1002135",
+  "name": "PICATODO ON OFF",
+  "price": 90000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 96,
+  "img": "catalog/general_096_0.webp"
+ },
+ {
+  "id": "general-96-1",
+  "code": "1002373",
+  "name": "BATIDORA ELECTRICA Rp1943",
+  "price": 94000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 96,
+  "img": "catalog/general_096_1.webp"
+ },
+ {
+  "id": "general-96-2",
+  "code": "1001770",
+  "name": "EXPRIMIDOR DE KALLEY NEGRO",
+  "price": 113000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 96,
+  "img": "catalog/general_096_2.webp"
+ },
+ {
+  "id": "general-97-0",
+  "code": "1002357",
+  "name": "MIXER PERSONAL ONOFF",
+  "price": 74000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 97,
+  "img": "catalog/general_097_0.webp",
+  "codes": [
+   "1002357",
+   "1002358",
+   "1002359",
+   "1002360"
+  ]
+ },
+ {
+  "id": "general-97-2",
+  "code": "1002372",
+  "name": "PULVERIZADOR ON OFF Rp2054",
+  "price": 124000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 97,
+  "img": "catalog/general_097_2.webp"
+ },
+ {
+  "id": "general-97-3",
+  "code": "1002361",
+  "name": "ESPUMADOR PERSONAL Rp2470",
+  "price": 99000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 97,
+  "img": "catalog/general_097_3.webp"
+ },
+ {
+  "id": "general-98-0",
+  "code": "1001821",
+  "name": "LICUADORA DEPORTIVA UNIVERSAL -",
+  "price": 240000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 98,
+  "img": "catalog/general_098_0.webp"
+ },
+ {
+  "id": "general-98-1",
+  "code": "1002356",
+  "name": "LICUADORA DE INMERSION ON OFF 4 EN 1",
+  "price": 260000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 98,
+  "img": "catalog/general_098_1.webp"
+ },
+ {
+  "id": "general-98-2",
+  "code": "1002757",
+  "name": "LICUADORA PROFESIONAL NINJA - 1,400W",
+  "price": 592000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 98,
+  "img": "catalog/general_098_2.webp"
+ },
+ {
+  "id": "general-99-0",
+  "code": "1001057",
+  "name": "LICUADORA IMUSA INFINY FORCE",
+  "price": 300000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 99,
+  "img": "catalog/general_099_0.webp"
+ },
+ {
+  "id": "general-99-1",
+  "code": "1001058",
+  "name": "LICUADORA IMUSA POWERMIX PLUS",
+  "price": 198000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 99,
+  "img": "catalog/general_099_1.webp"
+ },
+ {
+  "id": "general-99-2",
+  "code": "1001061",
+  "name": "LICUADORA OSTER CROMADA VASO VIDRIO",
+  "price": 480000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 99,
+  "img": "catalog/general_099_2.webp"
+ },
+ {
+  "id": "general-100-0",
+  "code": "1001819",
+  "name": "LICUADORA BLACK+DECKER DURAPRO",
+  "price": 189000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 100,
+  "img": "catalog/general_100_0.webp"
+ },
+ {
+  "id": "general-100-1",
+  "code": "1002363",
+  "name": "LICUADORA PROFESIONAL ON OFF",
+  "price": 752000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 100,
+  "img": "catalog/general_100_1.webp"
+ },
+ {
+  "id": "general-100-2",
+  "code": "1002362",
+  "name": "LICUADORA BASICA Rp2273",
+  "price": 139000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 100,
+  "img": "catalog/general_100_2.webp"
+ },
+ {
+  "id": "general-101-0",
+  "code": "1002582",
+  "name": "LICUADORA KALLEY 400W 1.5 LITROS",
+  "price": 117000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 101,
+  "img": "catalog/general_101_0.webp"
+ },
+ {
+  "id": "general-101-1",
+  "code": "1002379",
+  "name": "MANDOLINA Rp2348",
+  "price": 99000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 101,
+  "img": "catalog/general_101_1.webp"
+ },
+ {
+  "id": "general-101-2",
+  "code": "1002378",
+  "name": "CORTADOR 3 EN 1ON OFF Rp1358",
+  "price": 88000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 101,
+  "img": "catalog/general_101_2.webp"
+ },
+ {
+  "id": "general-102-0",
+  "code": "1001878",
+  "name": "OLLA A PRESION IMUSA 4 LITROS",
+  "price": 148000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 102,
+  "img": "catalog/general_102_0.webp"
+ },
+ {
+  "id": "general-102-1",
+  "code": "1001879",
+  "name": "OLLA A PRESIÓN IMUSA SECURITY",
+  "price": 234000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 102,
+  "img": "catalog/general_102_1.webp"
+ },
+ {
+  "id": "general-102-2",
+  "code": "1001880",
+  "name": "OLLA A PRESION KALLEY 6 LITROS",
+  "price": 174000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 102,
+  "img": "catalog/general_102_2.webp"
+ },
+ {
+  "id": "general-103-0",
+  "code": "1001881",
+  "name": "OLLA A PRESION KALLEY CIERRE EXTERNO 4.2 LITROS",
+  "price": 143000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 103,
+  "img": "catalog/general_103_0.webp"
+ },
+ {
+  "id": "general-103-1",
+  "code": "1001882",
+  "name": "OLLA A PRESION UNIVERSAL",
+  "price": 202000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 103,
+  "img": "catalog/general_103_1.webp"
+ },
+ {
+  "id": "general-103-2",
+  "code": "1001883",
+  "name": "OLLA A PRESION UNIVERSAL",
+  "price": 194000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 103,
+  "img": "catalog/general_103_2.webp"
+ },
+ {
+  "id": "general-104-0",
+  "code": "1002376",
+  "name": "OLLA A PRESION 5 L Rp2094",
+  "price": 499000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 104,
+  "img": "catalog/general_104_0.webp"
+ },
+ {
+  "id": "general-104-1",
+  "code": "1001798",
+  "name": "JUEGO DE OLLAS IMUSA SMART 5 PIEZAS",
+  "price": 213000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 104,
+  "img": "catalog/general_104_1.webp"
+ },
+ {
+  "id": "general-104-2",
+  "code": "1001803",
+  "name": "JUEGO DE OLLAS IMUSA TALENT 7 PIEZAS + OLLA A PRESIÓN 5420",
+  "price": 542000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 104,
+  "img": "catalog/general_104_2.webp"
+ },
+ {
+  "id": "general-105-0",
+  "code": "1001801",
+  "name": "JUEGO DE OLLAS IMUSA TALENT 11 PIEZAS",
+  "price": 597000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 105,
+  "img": "catalog/general_105_0.webp"
+ },
+ {
+  "id": "general-105-1",
+  "code": "1001804",
+  "name": "JUEGO DE OLLAS IMUSA TALENT 9 PIEZAS",
+  "price": 455000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 105,
+  "img": "catalog/general_105_1.webp"
+ },
+ {
+  "id": "general-105-2",
+  "code": "1001799",
+  "name": "JUEGO DE OLLAS IMUSA SMART 7 PIEZAS",
+  "price": 341000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 105,
+  "img": "catalog/general_105_2.webp"
+ },
+ {
+  "id": "general-106-0",
+  "code": "1002221",
+  "name": "JUEGO DE OLLAS UNIVERSAL 8 PIEZAS",
+  "price": 276000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 106,
+  "img": "catalog/general_106_0.webp"
+ },
+ {
+  "id": "general-106-1",
+  "code": "1002222",
+  "name": "JUEGO DE OLLAS UNIVERSAL 9 PIEZAS",
+  "price": 324000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 106,
+  "img": "catalog/general_106_1.webp"
+ },
+ {
+  "id": "general-106-2",
+  "code": "1001805",
+  "name": "JUEGO DE OLLAS UNIVERSAL 11 PIEZAS",
+  "price": 354000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 106,
+  "img": "catalog/general_106_2.webp"
+ },
+ {
+  "id": "general-107-0",
+  "code": "1001806",
+  "name": "JUEGO DE OLLAS UNIVERSAL 4 PIEZAS AMBAR",
+  "price": 167000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 107,
+  "img": "catalog/general_107_0.webp"
+ },
+ {
+  "id": "general-107-1",
+  "code": "1000084",
+  "name": "SET X3 SARTENES UNIVERSAL",
+  "price": 82000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 107,
+  "img": "catalog/general_107_1.webp"
+ },
+ {
+  "id": "general-107-2",
+  "code": "1001797",
+  "name": "JUEGO DE OLLAS DKASA ACERO 6 PIEZAS",
+  "price": 145000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 107,
+  "img": "catalog/general_107_2.webp"
+ },
+ {
+  "id": "general-108-0",
+  "code": "1002529",
+  "name": "SET MINI PREMIUM 6 PIEZAS ANTIADHERENTE",
+  "price": 199000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 108,
+  "img": "catalog/general_108_0.webp"
+ },
+ {
+  "id": "general-108-1",
+  "code": "1002377",
+  "name": "SET DE OLLAS VIDRIO 15 Y 20 Rp0428",
+  "price": 296000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 108,
+  "img": "catalog/general_108_1.webp"
+ },
+ {
+  "id": "general-108-2",
+  "code": "1002530",
+  "name": "BATERÍA 6 PIEZAS ANTIADHERENTE",
+  "price": 295000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 108,
+  "img": "catalog/general_108_2.webp"
+ },
+ {
+  "id": "general-109-0",
+  "code": "1002386",
+  "name": "SARTEN MULTI DESAYUNO Rp2400",
+  "price": 82000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 109,
+  "img": "catalog/general_109_0.webp"
+ },
+ {
+  "id": "general-109-1",
+  "code": "1001051",
+  "name": "BATIDORA KALLEY PEDESTAL",
+  "price": 289000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 109,
+  "img": "catalog/general_109_1.webp"
+ },
+ {
+  "id": "general-109-2",
+  "code": "1001771",
+  "name": "EXPRIMIDOR KALLEY BLANCO",
+  "price": 100000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 109,
+  "img": "catalog/general_109_2.webp"
+ },
+ {
+  "id": "general-110-0",
+  "code": "1002350",
+  "name": "CAFETERA NEGRA 1,2L ON OFF Rp1365",
+  "price": 164000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 110,
+  "img": "catalog/general_110_0.webp"
+ },
+ {
+  "id": "general-110-1",
+  "code": "1002352",
+  "name": "CAFETERA CAPSULAS (APTA PARA CAFÉ",
+  "price": 781000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 110,
+  "img": "catalog/general_110_1.webp"
+ },
+ {
+  "id": "general-110-2",
+  "code": "1001698",
+  "name": "CAFETERA IMUSA 6 TAZAS - JARRA VIDRIO",
+  "price": 145000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 110,
+  "img": "catalog/general_110_2.webp"
+ },
+ {
+  "id": "general-111-0",
+  "code": "1001699",
+  "name": "CAFETERA KALLEY 10 TAZAS - JARRA VIDRIO",
+  "price": 120000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 111,
+  "img": "catalog/general_111_0.webp"
+ },
+ {
+  "id": "general-111-1",
+  "code": "1001700",
+  "name": "CAFETERA KALLEY 12 TAZAS - JARRA VIDRIO",
+  "price": 168000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 111,
+  "img": "catalog/general_111_1.webp"
+ },
+ {
+  "id": "general-111-2",
+  "code": "1001701",
+  "name": "CAFETERA KALLEY 4 TAZAS",
+  "price": 97000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 111,
+  "img": "catalog/general_111_2.webp"
+ },
+ {
+  "id": "general-112-0",
+  "code": "1002351",
+  "name": "CAFETERA NEGRA 650MLON OFF Rp1603",
+  "price": 118000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 112,
+  "img": "catalog/general_112_0.webp"
+ },
+ {
+  "id": "general-112-1",
+  "code": "1002355",
+  "name": "HERVIDOR ELÉCTRICO CON INFUSOR ON OFF",
+  "price": 188000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 112,
+  "img": "catalog/general_112_1.webp"
+ },
+ {
+  "id": "general-112-2",
+  "code": "1001783",
+  "name": "HERVIDOR DE AGUA KALLEY ACERO",
+  "price": 142000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 112,
+  "img": "catalog/general_112_2.webp"
+ },
+ {
+  "id": "general-113-0",
+  "code": "1001702",
+  "name": "CAFETERA KALLEY 6 TAZAS PERCOLADORA",
+  "price": 80000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 113,
+  "img": "catalog/general_113_0.webp"
+ },
+ {
+  "id": "general-113-1",
+  "code": "1001784",
+  "name": "HERVIDOR DE AGUA KALLEY BLANCO",
+  "price": 120000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 113,
+  "img": "catalog/general_113_1.webp"
+ },
+ {
+  "id": "general-113-2",
+  "code": "1002383",
+  "name": "TERMO PERSONAL ON OFF Rp2225",
+  "price": 44000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 113,
+  "img": "catalog/general_113_2.webp"
+ },
+ {
+  "id": "general-114-0",
+  "code": "1002380",
+  "name": "TERMO BOMBA 1,9L ON OFF Rp1970",
+  "price": 74000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 114,
+  "img": "catalog/general_114_0.webp"
+ },
+ {
+  "id": "general-114-1",
+  "code": "1002381",
+  "name": "TERMO BOMBA 3L ON OFF Rp2568",
+  "price": 144000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 114,
+  "img": "catalog/general_114_1.webp"
+ },
+ {
+  "id": "general-114-2",
+  "code": "1002382",
+  "name": "TETERA SILBADORA 2L ON OFF Rp1969",
+  "price": 98000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 114,
+  "img": "catalog/general_114_2.webp"
+ },
+ {
+  "id": "general-115-0",
+  "code": "1002375",
+  "name": "CUCHILLO ELECTRICO ON OFF Rp1787",
+  "price": 134000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 115,
+  "img": "catalog/general_115_0.webp"
+ },
+ {
+  "id": "general-115-1",
+  "code": "1002384",
+  "name": "SET DE CUCHILLOS CON BASE Rp1212",
+  "price": 116000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 115,
+  "img": "catalog/general_115_1.webp"
+ },
+ {
+  "id": "general-115-2",
+  "code": "1002385",
+  "name": "AFILADOR DE CUCHILLOS Rp2253",
+  "price": 16000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 115,
+  "img": "catalog/general_115_2.webp"
+ },
+ {
+  "id": "general-116-0",
+  "code": "1001743",
+  "name": "CRISPETERA MINIJOY",
+  "price": 77000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 116,
+  "img": "catalog/general_116_0.webp"
+ },
+ {
+  "id": "general-116-1",
+  "code": "1002374",
+  "name": "CRISPETERA CARAMERIZABLE Rp2218",
+  "price": 197000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 116,
+  "img": "catalog/general_116_1.webp"
+ },
+ {
+  "id": "general-116-2",
+  "code": "1001742",
+  "name": "CRISPETERA KALLEY ROJA",
+  "price": 223000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 116,
+  "img": "catalog/general_116_2.webp"
+ },
+ {
+  "id": "general-117-0",
+  "code": "1001836",
+  "name": "LONCHERA ELECTRICA KALLEY",
+  "price": 78000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 117,
+  "img": "catalog/general_117_0.webp"
+ },
+ {
+  "id": "general-117-1",
+  "code": "1002550",
+  "name": "CHOCOLATERA ELECTRICA KALLEY",
+  "price": 278000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 117,
+  "img": "catalog/general_117_1.webp"
+ },
+ {
+  "id": "general-117-2",
+  "code": "1002447",
+  "name": "VAJILLA CORONA NOA",
+  "price": 275000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 117,
+  "img": "catalog/general_117_2.webp"
+ },
+ {
+  "id": "general-118-0",
+  "code": "1002448",
+  "name": "VAJILLA CORONA PERLA",
+  "price": 212000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 118,
+  "img": "catalog/general_118_0.webp"
+ },
+ {
+  "id": "general-118-1",
+  "code": "1002498",
+  "name": "VAJILLA CORONA VALENTINA DARK",
+  "price": 309000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 118,
+  "img": "catalog/general_118_1.webp"
+ },
+ {
+  "id": "general-118-2",
+  "code": "1002429",
+  "name": "VAJILLA CORONA CAOBA",
+  "price": 506000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 118,
+  "img": "catalog/general_118_2.webp"
+ },
+ {
+  "id": "general-119-0",
+  "code": "1002015",
+  "name": "VAJILLA CORONA ARMONIA",
+  "price": 566000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 119,
+  "img": "catalog/general_119_0.webp"
+ },
+ {
+  "id": "general-119-1",
+  "code": "1002430",
+  "name": "VAJILLA CORONA ARIANA",
+  "price": 338000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 119,
+  "img": "catalog/general_119_1.webp"
+ },
+ {
+  "id": "general-119-2",
+  "code": "1002024",
+  "name": "VAJILLA CORONA LUCIANA",
+  "price": 275000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 119,
+  "img": "catalog/general_119_2.webp"
+ },
+ {
+  "id": "general-120-0",
+  "code": "1002432",
+  "name": "VAJILLA CORONA AZURA",
+  "price": 342000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 120,
+  "img": "catalog/general_120_0.webp"
+ },
+ {
+  "id": "general-120-1",
+  "code": "1002029",
+  "name": "VAJILLA CORONA SERAFINA",
+  "price": 206000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 120,
+  "img": "catalog/general_120_1.webp"
+ },
+ {
+  "id": "general-120-2",
+  "code": "1002433",
+  "name": "VAJILLA CORONA ARMONIA",
+  "price": 275000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 120,
+  "img": "catalog/general_120_2.webp"
+ },
+ {
+  "id": "general-121-0",
+  "code": "1002441",
+  "name": "4 platos de postre. VAJILLA CORONA DANNA",
+  "price": 213000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 121,
+  "img": "catalog/general_121_0.webp"
+ },
+ {
+  "id": "general-121-1",
+  "code": "1002499",
+  "name": "VAJILLA CRISTAR SATURNO NADIR",
+  "price": 191000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 121,
+  "img": "catalog/general_121_1.webp"
+ },
+ {
+  "id": "general-121-2",
+  "code": "1002443",
+  "name": "VAJILLA CORONA GENOVA",
+  "price": 223000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 121,
+  "img": "catalog/general_121_2.webp"
+ },
+ {
+  "id": "general-122-0",
+  "code": "1002449",
+  "name": "VAJILLA CORONA SYLVIAN",
+  "price": 275000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 122,
+  "img": "catalog/general_122_0.webp"
+ },
+ {
+  "id": "general-122-1",
+  "code": "1002440",
+  "name": "VAJILLA CORONA CALA",
+  "price": 208000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 122,
+  "img": "catalog/general_122_1.webp"
+ },
+ {
+  "id": "general-122-2",
+  "code": "1002444",
+  "name": "VAJILLA CORONA LISBOA",
+  "price": 578000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 122,
+  "img": "catalog/general_122_2.webp"
+ },
+ {
+  "id": "general-123-0",
+  "code": "1002445",
+  "name": "VAJILLA CORONA MAREA",
+  "price": 565000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 123,
+  "img": "catalog/general_123_0.webp"
+ },
+ {
+  "id": "general-123-1",
+  "code": "1002446",
+  "name": "VAJILLA CORONA NEREA 4 tazas.",
+  "price": 203000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 123,
+  "img": "catalog/general_123_1.webp"
+ },
+ {
+  "id": "general-125-0",
+  "code": "1000091",
+  "name": "VENTILADOR SAMURAI AIRPROTEC MAXX 2 EN 1",
+  "price": 300000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 125,
+  "img": "catalog/general_125_0.webp"
+ },
+ {
+  "id": "general-125-1",
+  "code": "1001066",
+  "name": "VENTILADOR SAMURAI SILENCE FORCE",
+  "price": 457000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 125,
+  "img": "catalog/general_125_1.webp"
+ },
+ {
+  "id": "general-125-2",
+  "code": "1001067",
+  "name": "VENTILADOR SAMURAI SILENCEFORCE",
+  "price": 347000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 125,
+  "img": "catalog/general_125_2.webp"
+ },
+ {
+  "id": "general-126-0",
+  "code": "1002389",
+  "name": "VENTILADOR 3 EN 1 Rp0641",
+  "price": 321000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 126,
+  "img": "catalog/general_126_0.webp"
+ },
+ {
+  "id": "general-126-1",
+  "code": "1002387",
+  "name": "VENTILADOR BASICO Rp2344",
+  "price": 149000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 126,
+  "img": "catalog/general_126_1.webp"
+ },
+ {
+  "id": "general-126-2",
+  "code": "1002481",
+  "name": "VENTILADOR DE PISO 18\" ALKLIMA",
+  "price": 383000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 126,
+  "img": "catalog/general_126_2.webp"
+ },
+ {
+  "id": "general-127-0",
+  "code": "1002482",
+  "name": "VENTILADOR DE PARED 18\" ALKLIMA",
+  "price": 383000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 127,
+  "img": "catalog/general_127_0.webp"
+ },
+ {
+  "id": "general-127-1",
+  "code": "1002034",
+  "name": "VENTILADOR KALLEY DE MESA 8\"",
+  "price": 107000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 127,
+  "img": "catalog/general_127_1.webp"
+ },
+ {
+  "id": "general-127-2",
+  "code": "1002035",
+  "name": "VENTILADOR KALLEY INDUSTRIAL 20\"",
+  "price": 462000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 127,
+  "img": "catalog/general_127_2.webp"
+ },
+ {
+  "id": "general-128-0",
+  "code": "1002038",
+  "name": "VENTILADOR PARED UNIVERSAL 18\"",
+  "price": 268000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 128,
+  "img": "catalog/general_128_0.webp"
+ },
+ {
+  "id": "general-128-1",
+  "code": "1002388",
+  "name": "VENTILADOR DE TORRE CON CONTROL ON",
+  "price": 284000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 128,
+  "img": "catalog/general_128_1.webp"
+ },
+ {
+  "id": "general-128-2",
+  "code": "1002032",
+  "name": "VENTILADOR DE TORRE KALLEY NEGRO",
+  "price": 215000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 128,
+  "img": "catalog/general_128_2.webp"
+ },
+ {
+  "id": "general-129-0",
+  "code": "1002033",
+  "name": "VENTILADOR DKASA DE TORRE BLANCO",
+  "price": 207000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 129,
+  "img": "catalog/general_129_0.webp"
+ },
+ {
+  "id": "general-129-1",
+  "code": "1002036",
+  "name": "VENTILADOR NIA DE TORRE CON CONTROL",
+  "price": 208000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 129,
+  "img": "catalog/general_129_1.webp"
+ },
+ {
+  "id": "general-129-2",
+  "code": "1002037",
+  "name": "VENTILADOR ON OFF DE TORRE",
+  "price": 237000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 129,
+  "img": "catalog/general_129_2.webp"
+ },
+ {
+  "id": "general-130-0",
+  "code": "1001769",
+  "name": "ENFRIADOR DE AIRE MINI",
+  "price": 125000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 130,
+  "img": "catalog/general_130_0.webp"
+ },
+ {
+  "id": "general-130-1",
+  "code": "1001768",
+  "name": "ENFRIADOR DE AIRE KALLEY - GRANDE",
+  "price": 650000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 130,
+  "img": "catalog/general_130_1.webp"
+ },
+ {
+  "id": "general-130-2",
+  "code": "1002512",
+  "name": "AIRE ACONDICIONADO KALLEY",
+  "price": 2033000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 130,
+  "img": "catalog/general_130_2.webp"
+ },
+ {
+  "id": "general-131-0",
+  "code": "1000258",
+  "name": "AIRE ACONDICIONADO CONVENCIONAL",
+  "price": 2770000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 131,
+  "img": "catalog/general_131_0.webp"
+ },
+ {
+  "id": "general-131-1",
+  "code": "1002539",
+  "name": "AIRE ACONDICIONADO ON - OFF9.000 BTU 110V",
+  "price": 1907000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 131,
+  "img": "catalog/general_131_1.webp"
+ },
+ {
+  "id": "general-131-2",
+  "code": "1002540",
+  "name": "AIRE ACONDICIONADO ON - OFF BARU",
+  "price": 2083000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 131,
+  "img": "catalog/general_131_2.webp"
+ },
+ {
+  "id": "general-132-0",
+  "code": "1001412",
+  "name": "CALENTADOR BOSCH 5.5 LT TIRO NATURAL",
+  "price": 1200000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 132,
+  "img": "catalog/general_132_0.webp"
+ },
+ {
+  "id": "general-132-1",
+  "code": "1001410",
+  "name": "CALENTADOR RHEEM TN 5.5 LT TIRO NATURAL",
+  "price": 1050000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 132,
+  "img": "catalog/general_132_1.webp"
+ },
+ {
+  "id": "general-132-2",
+  "code": "1001411",
+  "name": "CALENTADOR HACEB 5.5 LT TIRO NATURAL",
+  "price": 1170000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 132,
+  "img": "catalog/general_132_2.webp"
+ },
+ {
+  "id": "general-134-0",
+  "code": "1001727",
+  "name": "CEPILLO SECADOR ONE STEEP",
+  "price": 63000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 134,
+  "img": "catalog/general_134_0.webp"
+ },
+ {
+  "id": "general-134-1",
+  "code": "1001728",
+  "name": "CEPILLO SECADOR REVLON ORIGINAL",
+  "price": 393000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 134,
+  "img": "catalog/general_134_1.webp"
+ },
+ {
+  "id": "general-134-2",
+  "code": "1001723",
+  "name": "CEPILLO SECADOR AGUACATE ECO",
+  "price": 58000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 134,
+  "img": "catalog/general_134_2.webp"
+ },
+ {
+  "id": "general-135-0",
+  "code": "1001724",
+  "name": "CEPILLO SECADOR BABYLISS",
+  "price": 463000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 135,
+  "img": "catalog/general_135_0.webp"
+ },
+ {
+  "id": "general-135-1",
+  "code": "1001725",
+  "name": "CEPILLO SECADOR BABYLISS",
+  "price": 488000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 135,
+  "img": "catalog/general_135_1.webp"
+ },
+ {
+  "id": "general-135-2",
+  "code": "1001816",
+  "name": "PIEDRAS Y PRESS ON SUN Bt9",
+  "price": 120000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 135,
+  "img": "catalog/general_135_2.webp"
+ },
+ {
+  "id": "general-136-0",
+  "code": "1001810",
+  "name": "LAMPARA DE UÑAS 48W",
+  "price": 88000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 136,
+  "img": "catalog/general_136_0.webp"
+ },
+ {
+  "id": "general-136-1",
+  "code": "1001811",
+  "name": "LAMPARA DE UÑAS 72W",
+  "price": 65000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 136,
+  "img": "catalog/general_136_1.webp"
+ },
+ {
+  "id": "general-136-2",
+  "code": "1001814",
+  "name": "LAMPARA PARA UÑAS T3 120W",
+  "price": 163000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 136,
+  "img": "catalog/general_136_2.webp"
+ },
+ {
+  "id": "general-137-0",
+  "code": "1001813",
+  "name": "LAMPARA DE UÑAS MINI 6W",
+  "price": 15000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 137,
+  "img": "catalog/general_137_0.webp"
+ },
+ {
+  "id": "general-137-1",
+  "code": "1001624",
+  "name": "AFEITADORA DAMA KEMEI",
+  "price": 41000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 137,
+  "img": "catalog/general_137_1.webp"
+ },
+ {
+  "id": "general-137-2",
+  "code": "1001747",
+  "name": "MULTIFUNCIONAL CMS CELESTE 4 EN 1",
+  "price": 160000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 137,
+  "img": "catalog/general_137_2.webp"
+ },
+ {
+  "id": "general-138-0",
+  "code": "1002579",
+  "name": "DRILL DE UÑAS DW-100 3000 RPM",
+  "price": 28000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 138,
+  "img": "catalog/general_138_0.webp"
+ },
+ {
+  "id": "general-138-1",
+  "code": "1002577",
+  "name": "DRILL DE UÑAS 30.000 RPM",
+  "price": 150000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 138,
+  "img": "catalog/general_138_1.webp"
+ },
+ {
+  "id": "general-138-2",
+  "code": "1002578",
+  "name": "INALAMBRICO PRISMATIC",
+  "price": 275000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 138,
+  "img": "catalog/general_138_2.webp"
+ },
+ {
+  "id": "general-139-0",
+  "code": "1001884",
+  "name": "OLLA DE CERA",
+  "price": 63000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 139,
+  "img": "catalog/general_139_0.webp"
+ },
+ {
+  "id": "general-139-1",
+  "code": "1001837",
+  "name": "MALETA DIAMOND ESPECIAL -",
+  "price": 375000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 139,
+  "img": "catalog/general_139_1.webp"
+ },
+ {
+  "id": "general-139-2",
+  "code": "1001845",
+  "name": "MAQUINA DE MOTILAR WAHL",
+  "price": 688000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 139,
+  "img": "catalog/general_139_2.webp"
+ },
+ {
+  "id": "general-140-0",
+  "code": "1001746",
+  "name": "DEPILADOR NARIZ Y OIDOS - TRIMMER 2 EN 1",
+  "price": 45000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 140,
+  "img": "catalog/general_140_0.webp"
+ },
+ {
+  "id": "general-140-1",
+  "code": "1001633",
+  "name": "AFEITADORA SHAVER VGR V-331",
+  "price": 71000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 140,
+  "img": "catalog/general_140_1.webp"
+ },
+ {
+  "id": "general-140-2",
+  "code": "1001730",
+  "name": "COMBO BARBER PROFESIONAL",
+  "price": 960000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 140,
+  "img": "catalog/general_140_2.webp"
+ },
+ {
+  "id": "general-141-0",
+  "code": "1001628",
+  "name": "AFEITADORA REMINGTON 5 EN 1 DE PILAS",
+  "price": 163000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 141,
+  "img": "catalog/general_141_0.webp"
+ },
+ {
+  "id": "general-141-1",
+  "code": "1001629",
+  "name": "AFEITADORA SHAVER ANDIS PROFOIL",
+  "price": 588000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 141,
+  "img": "catalog/general_141_1.webp"
+ },
+ {
+  "id": "general-141-2",
+  "code": "1001630",
+  "name": "AFEITADORA SHAVER NIA AN 1763 METALICA",
+  "price": 263000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 141,
+  "img": "catalog/general_141_2.webp"
+ },
+ {
+  "id": "general-142-0",
+  "code": "1001631",
+  "name": "AFEITADORA SHAVER VGR CON PANTALLA 332 PLATEADA",
+  "price": 170000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 142,
+  "img": "catalog/general_142_0.webp"
+ },
+ {
+  "id": "general-142-1",
+  "code": "1001846",
+  "name": "MAQUINA DE MOTILAR WAHL",
+  "price": 950000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 142,
+  "img": "catalog/general_142_1.webp"
+ },
+ {
+  "id": "general-142-2",
+  "code": "1001634",
+  "name": "AFEITADORA VGR 8 EN 1",
+  "price": 110000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 142,
+  "img": "catalog/general_142_2.webp"
+ },
+ {
+  "id": "general-143-0",
+  "code": "1001839",
+  "name": "MAQUINA DE MOTILAR JOHNSON PLATEADA JH 118 INALÁMBRICA",
+  "price": 188000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 143,
+  "img": "catalog/general_143_0.webp"
+ },
+ {
+  "id": "general-143-1",
+  "code": "1001840",
+  "name": "MAQUINA DE MOTILAR MAGIC CLIP",
+  "price": 537000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 143,
+  "img": "catalog/general_143_1.webp"
+ },
+ {
+  "id": "general-143-2",
+  "code": "1001841",
+  "name": "MAQUINA DE MOTILAR MAGIC CLIP INALAMBRICA",
+  "price": 845000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 143,
+  "img": "catalog/general_143_2.webp"
+ },
+ {
+  "id": "general-144-0",
+  "code": "1001842",
+  "name": "MAQUINA DE MOTILAR TIPO WAHL - COPIA",
+  "price": 70000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 144,
+  "img": "catalog/general_144_0.webp"
+ },
+ {
+  "id": "general-144-1",
+  "code": "1001843",
+  "name": "COMBO 21 PIEZAS - 3 MAQUINAS",
+  "price": 450000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 144,
+  "img": "catalog/general_144_1.webp"
+ },
+ {
+  "id": "general-144-2",
+  "code": "1001844",
+  "name": "MAQUINA DE MOTILAR WAHL DESIGNER",
+  "price": 450000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 144,
+  "img": "catalog/general_144_2.webp"
+ },
+ {
+  "id": "general-145-0",
+  "code": "1001848",
+  "name": "MAQUINA DE MOTILAR WAHL SENIOR DE CABLE",
+  "price": 750000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 145,
+  "img": "catalog/general_145_0.webp"
+ },
+ {
+  "id": "general-145-1",
+  "code": "1001928",
+  "name": "PLANCHA DE CABELLO BABYLISS PERILLA ANCHA 1\" 1/2",
+  "price": 663000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 145,
+  "img": "catalog/general_145_1.webp"
+ },
+ {
+  "id": "general-145-2",
+  "code": "1001929",
+  "name": "PLANCHA DE CABELLO BABYLISS PERILLA DELGADA",
+  "price": 575000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 145,
+  "img": "catalog/general_145_2.webp"
+ },
+ {
+  "id": "general-146-0",
+  "code": "1001930",
+  "name": "PLANCHA DE CABELLO BABYLISS",
+  "price": 775000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 146,
+  "img": "catalog/general_146_0.webp"
+ },
+ {
+  "id": "general-146-1",
+  "code": "1001931",
+  "name": "PLANCHA DE CABELLO POLLUX CMS - 021",
+  "price": 425000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 146,
+  "img": "catalog/general_146_1.webp"
+ },
+ {
+  "id": "general-146-2",
+  "code": "1001933",
+  "name": "PLANCHA DE CABELLO REMINGTON",
+  "price": 337000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 146,
+  "img": "catalog/general_146_2.webp"
+ },
+ {
+  "id": "general-147-0",
+  "code": "1001932",
+  "name": "PLANCHA DE CABELLO REMINGTON AGUACATE",
+  "price": 312000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 147,
+  "img": "catalog/general_147_0.webp"
+ },
+ {
+  "id": "general-147-1",
+  "code": "1001924",
+  "name": "PLANCHA DE CABELLO ALIZZ",
+  "price": 255000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 147,
+  "img": "catalog/general_147_1.webp"
+ },
+ {
+  "id": "general-147-2",
+  "code": "1001925",
+  "name": "PLANCHA DE CABELLO BABYLISS DIGITAL ANCHA 4094",
+  "price": 800000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 147,
+  "img": "catalog/general_147_2.webp"
+ },
+ {
+  "id": "general-148-0",
+  "code": "1001926",
+  "name": "PLANCHA DE CABELLO BABYLISS DIGITAL DELGADA 4091",
+  "price": 851000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 148,
+  "img": "catalog/general_148_0.webp"
+ },
+ {
+  "id": "general-148-1",
+  "code": "1001927",
+  "name": "PLANCHA DE CABELLO BABYLISS",
+  "price": 1150000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 148,
+  "img": "catalog/general_148_1.webp"
+ },
+ {
+  "id": "general-148-2",
+  "code": "1001958",
+  "name": "RIZADOR DE TUBO GRUESO WAER",
+  "price": 63000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 148,
+  "img": "catalog/general_148_2.webp"
+ },
+ {
+  "id": "general-149-0",
+  "code": "1001960",
+  "name": "RIZADOR TUBO HYDRA CMS TUBO GRUESO",
+  "price": 238000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 149,
+  "img": "catalog/general_149_0.webp"
+ },
+ {
+  "id": "general-149-1",
+  "code": "1001957",
+  "name": "RIZADOR DE CABELLO EN ESPIRAL",
+  "price": 33000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 149,
+  "img": "catalog/general_149_1.webp"
+ },
+ {
+  "id": "general-149-2",
+  "code": "1001956",
+  "name": "RIZADOR 3 TUBOS ONDAS DE SIRENA",
+  "price": 70000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 149,
+  "img": "catalog/general_149_2.webp"
+ },
+ {
+  "id": "general-150-0",
+  "code": "1001974",
+  "name": "SECADOR JOHNSON TRIPLE PROTEC",
+  "price": 138000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 150,
+  "img": "catalog/general_150_0.webp"
+ },
+ {
+  "id": "general-150-1",
+  "code": "1001970",
+  "name": "SECADOR DE CABELLO BABYLISS PRO 6100",
+  "price": 442000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 150,
+  "img": "catalog/general_150_1.webp"
+ },
+ {
+  "id": "general-150-2",
+  "code": "1001971",
+  "name": "SECADOR DE CABELLO CMS CANES",
+  "price": 158000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 150,
+  "img": "catalog/general_150_2.webp"
+ },
+ {
+  "id": "general-151-0",
+  "code": "1001967",
+  "name": "SECADOR ALIZZ TURBO 21000 ROSADO, EDICION ESPECIAL",
+  "price": 246000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 151,
+  "img": "catalog/general_151_0.webp"
+ },
+ {
+  "id": "general-151-1",
+  "code": "1001968",
+  "name": "SECADOR ALIZZ TURBO 21000",
+  "price": 293000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 151,
+  "img": "catalog/general_151_1.webp"
+ },
+ {
+  "id": "general-151-2",
+  "code": "1001969",
+  "name": "SECADOR COSMO NAVI 2400W",
+  "price": 373000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 151,
+  "img": "catalog/general_151_2.webp"
+ },
+ {
+  "id": "general-152-0",
+  "code": "1001973",
+  "name": "SECADOR DE CABELLO REMINGTON MORADO",
+  "price": 292000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 152,
+  "img": "catalog/general_152_0.webp"
+ },
+ {
+  "id": "general-152-1",
+  "code": "1001775",
+  "name": "FLAWLESS FACIAL 2 en 1",
+  "price": 20000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 152,
+  "img": "catalog/general_152_1.webp"
+ },
+ {
+  "id": "general-152-2",
+  "code": "1001773",
+  "name": "EXTRACTOR DE ESPINILLA",
+  "price": 71000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 152,
+  "img": "catalog/general_152_2.webp"
+ },
+ {
+  "id": "general-153-0",
+  "code": "1001774",
+  "name": "FLAWLESS DE CEJAS",
+  "price": 20000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 153,
+  "img": "catalog/general_153_0.webp"
+ },
+ {
+  "id": "general-153-1",
+  "code": "1001855",
+  "name": "MASAJEADOR PISTOLA FRIO Y CALIENTE",
+  "price": 163000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 153,
+  "img": "catalog/general_153_1.webp"
+ },
+ {
+  "id": "general-153-2",
+  "code": "1001856",
+  "name": "MASAJEADORA PISTOLA",
+  "price": 88000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 153,
+  "img": "catalog/general_153_2.webp"
+ },
+ {
+  "id": "general-155-0",
+  "code": "1001056",
+  "name": "KIT TALADRO INALAMBRICO KALLEY 2 BATERIAS",
+  "price": 655000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 155,
+  "img": "catalog/general_155_0.webp"
+ },
+ {
+  "id": "general-155-1",
+  "code": "1002504",
+  "name": "TALADRO INALAMBRICO 2 BATERIAS AZUL",
+  "price": 245000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 155,
+  "img": "catalog/general_155_1.webp"
+ },
+ {
+  "id": "general-155-2",
+  "code": "1002505",
+  "name": "TALADRO KALLEY DOBLE BATERIA",
+  "price": 510000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 155,
+  "img": "catalog/general_155_2.webp"
+ },
+ {
+  "id": "general-156-0",
+  "code": "1001659",
+  "name": "ATORNILLADOR INALAMBRICO K-A14",
+  "price": 100000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 156,
+  "img": "catalog/general_156_0.webp"
+ },
+ {
+  "id": "general-156-1",
+  "code": "1002503",
+  "name": "SIERRA ELECTRICA CON 2 BATERIAS",
+  "price": 168000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 156,
+  "img": "catalog/general_156_1.webp"
+ },
+ {
+  "id": "general-156-2",
+  "code": "1001053",
+  "name": "HIDROLAVADORA KALLEY",
+  "price": 748000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 156,
+  "img": "catalog/general_156_2.webp"
+ },
+ {
+  "id": "general-157-0",
+  "code": "1002511",
+  "name": "HIDROLAVADORA RECARGABLE 2 BATERIAS",
+  "price": 138000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 157,
+  "img": "catalog/general_157_0.webp"
+ },
+ {
+  "id": "general-157-1",
+  "code": "1001764",
+  "name": "DUCHA REGADERA Y MANGUERA",
+  "price": 286000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 157,
+  "img": "catalog/general_157_1.webp"
+ },
+ {
+  "id": "general-157-2",
+  "code": "1001763",
+  "name": "DUCHA BOCCHERINI LUSSO 220W NEGRA",
+  "price": 298000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 157,
+  "img": "catalog/general_157_2.webp"
+ },
+ {
+  "id": "general-158-0",
+  "code": "1001760",
+  "name": "DUCHA BOCCHERINI LUSSO 110W BLANCA",
+  "price": 303000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 158,
+  "img": "catalog/general_158_0.webp"
+ },
+ {
+  "id": "general-158-1",
+  "code": "1001761",
+  "name": "DUCHA BOCCHERINI LUSSO 110W NEGRA",
+  "price": 336000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 158,
+  "img": "catalog/general_158_1.webp"
+ },
+ {
+  "id": "general-158-2",
+  "code": "1001762",
+  "name": "DUCHA BOCCHERINI LUSSO 220W BLANCA",
+  "price": 280000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 158,
+  "img": "catalog/general_158_2.webp"
+ },
+ {
+  "id": "general-159-0",
+  "code": "1001765",
+  "name": "DUCHA REGADERA Y MANGUERA",
+  "price": 286000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 159,
+  "img": "catalog/general_159_0.webp"
+ },
+ {
+  "id": "general-159-1",
+  "code": "1002000",
+  "name": "TENDEDERO DE ROPA 80 CM",
+  "price": 155000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 159,
+  "img": "catalog/general_159_1.webp"
+ },
+ {
+  "id": "general-159-2",
+  "code": "1002002",
+  "name": "TENDEDERO DE ROPA 80 CM",
+  "price": 171000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 159,
+  "img": "catalog/general_159_2.webp"
+ },
+ {
+  "id": "general-159-3",
+  "code": "1002001",
+  "name": "TENDEDERO DE ROPA 60 CM",
+  "price": 135000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 159,
+  "img": "catalog/general_159_3.webp"
+ },
+ {
+  "id": "general-159-4",
+  "code": "1002003",
+  "name": "TENDEDERO FLEXIBLE Z",
+  "price": 199000,
+  "catalog": "general",
+  "catalogName": "Tecnología para el Hogar",
+  "page": 159,
+  "img": "catalog/general_159_4.webp"
+ },
+ {
+  "id": "energia-2-0",
+  "code": "1002461",
+  "name": "ECOFLOW PLAN ILIMITADO",
+  "price": 6228000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 2,
+  "img": "catalog/energia_002_0.webp"
+ },
+ {
+  "id": "energia-2-1",
+  "code": "1002462",
+  "name": "KIT MOVIL STARLINK -",
+  "price": 4120000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 2,
+  "img": "catalog/energia_002_1.webp"
+ },
+ {
+  "id": "energia-2-2",
+  "code": "1000260",
+  "name": "POTENCIA 300W - CAPACIDAD 256WH",
+  "price": 1111000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 2,
+  "img": "catalog/energia_002_2.webp"
+ },
+ {
+  "id": "energia-3-0",
+  "code": "1000263",
+  "name": "POTENCIA 300W - CAPACIDAD 245WH",
+  "price": 1556000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 3,
+  "img": "catalog/energia_003_0.webp"
+ },
+ {
+  "id": "energia-3-1",
+  "code": "1000264",
+  "name": "POTENCIA 300W - CAPACIDAD 245WH",
+  "price": 1611000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 3,
+  "img": "catalog/energia_003_1.webp"
+ },
+ {
+  "id": "energia-3-2",
+  "code": "1000298",
+  "name": "POWER STATION SE12",
+  "price": 850000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 3,
+  "img": "catalog/energia_003_2.webp"
+ },
+ {
+  "id": "energia-4-0",
+  "code": "1000271",
+  "name": "POTENCIA 500W - CAPACIDAD 980WH",
+  "price": 3333000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 4,
+  "img": "catalog/energia_004_0.webp"
+ },
+ {
+  "id": "energia-4-1",
+  "code": "1000261",
+  "name": "POTENCIA 500W - CAPACIDAD 512WH",
+  "price": 2667000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 4,
+  "img": "catalog/energia_004_1.webp"
+ },
+ {
+  "id": "energia-4-2",
+  "code": "1000265",
+  "name": "POTENCIA 600W - CAPACIDAD 286WH",
+  "price": 1945000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 4,
+  "img": "catalog/energia_004_2.webp"
+ },
+ {
+  "id": "energia-5-0",
+  "code": "1000262",
+  "name": "POTENCIA 800W - CAPACIDAD 768WH",
+  "price": 2778000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 5,
+  "img": "catalog/energia_005_0.webp"
+ },
+ {
+  "id": "energia-5-1",
+  "code": "1000268",
+  "name": "POTENCIA 1.8KW - CAPACIDAD 1KWH",
+  "price": 5167000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 5,
+  "img": "catalog/energia_005_1.webp"
+ },
+ {
+  "id": "energia-5-2",
+  "code": "1000269",
+  "name": "POTENCIA 1.8KW - CAPACIDAD 1KWH",
+  "price": 5889000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 5,
+  "img": "catalog/energia_005_2.webp"
+ },
+ {
+  "id": "energia-6-0",
+  "code": "1000266",
+  "name": "POTENCIA 1.8KW - CAPACIDAD 1KWH",
+  "price": 4445000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 6,
+  "img": "catalog/energia_006_0.webp"
+ },
+ {
+  "id": "energia-6-1",
+  "code": "1000267",
+  "name": "POTENCIA 2.4KW - CAPACIDAD 2KWH",
+  "price": 7778000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 6,
+  "img": "catalog/energia_006_1.webp"
+ },
+ {
+  "id": "energia-6-2",
+  "code": "1002451",
+  "name": "POTENCIA 4W - CAPACIDAD 4WH",
+  "price": 22223000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 6,
+  "img": "catalog/energia_006_2.webp"
+ },
+ {
+  "id": "energia-7-0",
+  "code": "1000270",
+  "name": "POTENCIA 4W - CAPACIDAD 4WH",
+  "price": 31667000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 7,
+  "img": "catalog/energia_007_0.webp"
+ },
+ {
+  "id": "energia-7-1",
+  "code": "1000299",
+  "name": "PEDESTAL PARA CONEXIÓN CON",
+  "price": 187000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 7,
+  "img": "catalog/energia_007_1.webp"
+ },
+ {
+  "id": "energia-7-2",
+  "code": "1000350",
+  "name": "LUMINARIA PUBLICA SOLAR 120W",
+  "price": 134000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 7,
+  "img": "catalog/energia_007_2.webp"
+ },
+ {
+  "id": "energia-8-0",
+  "code": "1000351",
+  "name": "LUMINARIA PUBLICA SOLAR 200W",
+  "price": 210000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 8,
+  "img": "catalog/energia_008_0.webp"
+ },
+ {
+  "id": "energia-8-1",
+  "code": "1000352",
+  "name": "LUMINARIA PUBLICA SOLAR 300W",
+  "price": 391000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 8,
+  "img": "catalog/energia_008_1.webp"
+ },
+ {
+  "id": "energia-8-2",
+  "code": "1000353",
+  "name": "REFLECTOR SOLAR 140W 6500K",
+  "price": 143000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 8,
+  "img": "catalog/energia_008_2.webp"
+ },
+ {
+  "id": "energia-9-0",
+  "code": "1000354",
+  "name": "REFLECTOR SOLAR 200W 6500K",
+  "price": 222000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 9,
+  "img": "catalog/energia_009_0.webp"
+ },
+ {
+  "id": "energia-9-1",
+  "code": "1000355",
+  "name": "REFLECTOR SOLAR 300W 6500K",
+  "price": 301000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 9,
+  "img": "catalog/energia_009_1.webp"
+ },
+ {
+  "id": "energia-9-2",
+  "code": "1000272",
+  "name": "PANEL SOLAR FLEXIBLE 100W",
+  "price": 778000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 9,
+  "img": "catalog/energia_009_2.webp"
+ },
+ {
+  "id": "energia-10-0",
+  "code": "1000273",
+  "name": "PANEL SOLAR 220W PLEGABLE",
+  "price": 2000000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 10,
+  "img": "catalog/energia_010_0.webp"
+ },
+ {
+  "id": "energia-10-1",
+  "code": "1002453",
+  "name": "PANEL SOLAR 160W PLEGABLE",
+  "price": 1667000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 10,
+  "img": "catalog/energia_010_1.webp"
+ },
+ {
+  "id": "energia-10-2",
+  "code": "1000360",
+  "name": "PANEL SOLAR POLICRISTALINO 280W",
+  "price": 433000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 10,
+  "img": "catalog/energia_010_2.webp"
+ },
+ {
+  "id": "energia-11-0",
+  "code": "1000361",
+  "name": "PANEL SOLAR MONOCRISTALINO",
+  "price": 480000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 11,
+  "img": "catalog/energia_011_0.webp"
+ },
+ {
+  "id": "energia-11-1",
+  "code": "1000357",
+  "name": "LAMPARA SOLAR 2 BOMBILLOS",
+  "price": 26000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 11,
+  "img": "catalog/energia_011_1.webp"
+ },
+ {
+  "id": "energia-11-2",
+  "code": "1000356",
+  "name": "LAMPARA SOLAR 1 BOMBILLO",
+  "price": 17000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 11,
+  "img": "catalog/energia_011_2.webp"
+ },
+ {
+  "id": "energia-12-0",
+  "code": "1001460",
+  "name": "BICICLETA ELECTRICA MIBIKE",
+  "price": 1995000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 12,
+  "img": "catalog/energia_012_0.webp"
+ },
+ {
+  "id": "energia-12-1",
+  "code": "1002128",
+  "name": "POTENCIA VELOCIDAD AUTONOMIA",
+  "price": 3080000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 12,
+  "img": "catalog/energia_012_1.webp"
+ },
+ {
+  "id": "energia-12-2",
+  "code": "1002129",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 3665000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 12,
+  "img": "catalog/energia_012_2.webp"
+ },
+ {
+  "id": "energia-13-0",
+  "code": "1002304",
+  "name": "BICIMOTO ELECTRICA ZEUS",
+  "price": 6391000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 13,
+  "img": "catalog/energia_013_0.webp"
+ },
+ {
+  "id": "energia-13-1",
+  "code": "1002485",
+  "name": "POTENCIA VELOCIDAD AUTONOMIA",
+  "price": 5736000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 13,
+  "img": "catalog/energia_013_1.webp"
+ },
+ {
+  "id": "energia-13-2",
+  "code": "1002225",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 6083000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 13,
+  "img": "catalog/energia_013_2.webp"
+ },
+ {
+  "id": "energia-14-0",
+  "code": "1002228",
+  "name": "BICIMOTO ELECTRICA POLAR",
+  "price": 6378000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 14,
+  "img": "catalog/energia_014_0.webp"
+ },
+ {
+  "id": "energia-14-1",
+  "code": "1002239",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 5250000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 14,
+  "img": "catalog/energia_014_1.webp"
+ },
+ {
+  "id": "energia-14-2",
+  "code": "1002245",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 6391000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 14,
+  "img": "catalog/energia_014_2.webp"
+ },
+ {
+  "id": "energia-15-0",
+  "code": "1002289",
+  "name": "BICIMOTO ELECTRICA SOL 60V",
+  "price": 3739000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 15,
+  "img": "catalog/energia_015_0.webp"
+ },
+ {
+  "id": "energia-15-1",
+  "code": "1002291",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 3870000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 15,
+  "img": "catalog/energia_015_1.webp"
+ },
+ {
+  "id": "energia-15-2",
+  "code": "1002296",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 4620000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 15,
+  "img": "catalog/energia_015_2.webp"
+ },
+ {
+  "id": "energia-16-0",
+  "code": "1002306",
+  "name": "BICIMOTO ELECTRICA REINA",
+  "price": 5792000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 16,
+  "img": "catalog/energia_016_0.webp"
+ },
+ {
+  "id": "energia-16-1",
+  "code": "1002307",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 6314000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 16,
+  "img": "catalog/energia_016_1.webp"
+ },
+ {
+  "id": "energia-16-2",
+  "code": "1002308",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 6818000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 16,
+  "img": "catalog/energia_016_2.webp"
+ },
+ {
+  "id": "energia-16-3",
+  "code": "1002311",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 3675000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 16,
+  "img": "catalog/energia_016_3.webp"
+ },
+ {
+  "id": "energia-17-0",
+  "code": "1002255",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 6378000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 17,
+  "img": "catalog/energia_017_0.webp"
+ },
+ {
+  "id": "energia-17-1",
+  "code": "1002267",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 6599000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 17,
+  "img": "catalog/energia_017_1.webp"
+ },
+ {
+  "id": "energia-17-2",
+  "code": "1002273",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 3885000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 17,
+  "img": "catalog/energia_017_2.webp"
+ },
+ {
+  "id": "energia-18-0",
+  "code": "1002279",
+  "name": "BICIMOTO ELECTRICA PHYTON",
+  "price": 4025000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 18,
+  "img": "catalog/energia_018_0.webp"
+ },
+ {
+  "id": "energia-18-1",
+  "code": "1002320",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 9899000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 18,
+  "img": "catalog/energia_018_1.webp"
+ },
+ {
+  "id": "energia-18-2",
+  "code": "1002319",
+  "name": "BICIMOTO ELECTRICA",
+  "price": 7992000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 18,
+  "img": "catalog/energia_018_2.webp"
+ },
+ {
+  "id": "energia-19-0",
+  "code": "1002484",
+  "name": "POTENCIA VELOCIDAD AUTONOMIA",
+  "price": 4988000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 19,
+  "img": "catalog/energia_019_0.webp"
+ },
+ {
+  "id": "energia-19-1",
+  "code": "1002271",
+  "name": "PATINETA ELECTRÍCA",
+  "price": 4252000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 19,
+  "img": "catalog/energia_019_1.webp"
+ },
+ {
+  "id": "energia-19-2",
+  "code": "1002272",
+  "name": "PATINETA ELECTRÍCA",
+  "price": 5412000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 19,
+  "img": "catalog/energia_019_2.webp"
+ },
+ {
+  "id": "energia-20-0",
+  "code": "1001460",
+  "name": "CASCOS CERTIFICADOS",
+  "price": 180000,
+  "catalog": "energia",
+  "catalogName": "Movilidad Eléctrica & Energía Sostenible",
+  "page": 20,
+  "img": "catalog/energia_020_0.webp"
+ },
+ {
+  "id": "muebles-2",
+  "code": "1000193",
+  "codes": [
+   "1000193",
+   "1000187",
+   "1000194",
+   "1000188",
+   "1000195",
+   "1000189"
+  ],
+  "name": "Combo Alcoba (Colchón + Espaldar + Base Cama)",
+  "price": 1300000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 2,
+  "img": "catalog/muebles_002.webp"
+ },
+ {
+  "id": "muebles-3-0",
+  "code": "1000163",
+  "name": "COLCHON RESORTADO POLIESTER",
+  "price": 567000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 3,
+  "img": "catalog/muebles_003_0.webp",
+  "codes": [
+   "1000163",
+   "1000164",
+   "1000165",
+   "1000166"
+  ],
+  "variants": [
+   {
+    "code": "1000163",
+    "size": "160X190X22cm",
+    "price": 900000
+   },
+   {
+    "code": "1000164",
+    "size": "140X190X22cm",
+    "price": 733000
+   },
+   {
+    "code": "1000165",
+    "size": "120X190X22cm",
+    "price": 600000
+   },
+   {
+    "code": "1000166",
+    "size": "100X190X22cm",
+    "price": 567000
+   }
+  ]
+ },
+ {
+  "id": "muebles-3-1",
+  "code": "1000167",
+  "name": "COLCHON RESORTADO TEJIDO DE PUNTO",
+  "price": 592000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 3,
+  "img": "catalog/muebles_003_1.webp",
+  "codes": [
+   "1000167",
+   "1000168",
+   "1000169",
+   "1000170"
+  ],
+  "variants": [
+   {
+    "code": "1000167",
+    "size": "160X190X22cm",
+    "price": 933000
+   },
+   {
+    "code": "1000168",
+    "size": "140X190X22cm",
+    "price": 742000
+   },
+   {
+    "code": "1000169",
+    "size": "120X190X22cm",
+    "price": 667000
+   },
+   {
+    "code": "1000170",
+    "size": "100X190X22cm",
+    "price": 592000
+   }
+  ]
+ },
+ {
+  "id": "muebles-3-2",
+  "code": "1000172",
+  "name": "COLCHON DOBLE PILLOW CASATA TEJIDO DE PUNTO",
+  "price": 1167000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 3,
+  "img": "catalog/muebles_003_2.webp",
+  "codes": [
+   "1000172",
+   "1000173",
+   "1000174",
+   "1000175"
+  ],
+  "variants": [
+   {
+    "code": "1000172",
+    "size": "160X190X28cm",
+    "price": 2767000
+   },
+   {
+    "code": "1000173",
+    "size": "140X190X28cm",
+    "price": 1483000
+   },
+   {
+    "code": "1000174",
+    "size": "120X190X28cm",
+    "price": 1317000
+   },
+   {
+    "code": "1000175",
+    "size": "100X190X28cm",
+    "price": 1167000
+   }
+  ]
+ },
+ {
+  "id": "muebles-4-0",
+  "code": "1000177",
+  "name": "COLCHON DOBLE PILLOW RESORTADO TEJIDO DE PUNTO",
+  "price": 1008000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 4,
+  "img": "catalog/muebles_004_0.webp",
+  "codes": [
+   "1000177",
+   "1000178",
+   "1000179",
+   "1000180"
+  ],
+  "variants": [
+   {
+    "code": "1000177",
+    "size": "160X190X28cm",
+    "price": 1617000
+   },
+   {
+    "code": "1000178",
+    "size": "140X190X28cm",
+    "price": 1300000
+   },
+   {
+    "code": "1000179",
+    "size": "100X190X28cm",
+    "price": 1158000
+   },
+   {
+    "code": "1000180",
+    "size": "100X190X28cm",
+    "price": 1008000
+   }
+  ]
+ },
+ {
+  "id": "muebles-4-1",
+  "code": "1000176",
+  "name": "COLCHON DOBLE PILLOW RESORTADO LIBRO TEJIDO DE PUNTO",
+  "price": 2750000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 4,
+  "img": "catalog/muebles_004_1.webp",
+  "codes": [
+   "1000176"
+  ],
+  "variants": [
+   {
+    "code": "1000176",
+    "size": "200X200X28cm",
+    "price": 2750000
+   }
+  ]
+ },
+ {
+  "id": "muebles-4-2",
+  "code": "1000171",
+  "name": "COLCHON DOBLE PILLOW CASATA LIBRO TEJIDO DE PUNTO",
+  "price": 3083000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 4,
+  "img": "catalog/muebles_004_2.webp",
+  "codes": [
+   "1000171"
+  ],
+  "variants": [
+   {
+    "code": "1000171",
+    "size": "200X200X28cm",
+    "price": 3083000
+   }
+  ]
+ },
+ {
+  "id": "muebles-5-0",
+  "code": "1000181",
+  "name": "BASE CAMA MODULAR TELA ANTI RASGUÑO",
+  "price": 486000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 5,
+  "img": "catalog/muebles_005_0.webp",
+  "codes": [
+   "1000181",
+   "1000182",
+   "1000183",
+   "1002417"
+  ],
+  "variants": [
+   {
+    "code": "1000181",
+    "size": "100X190cm",
+    "price": 486000
+   },
+   {
+    "code": "1000182",
+    "size": "120X190cm",
+    "price": 486000
+   },
+   {
+    "code": "1000183",
+    "size": "140X190cm",
+    "price": 486000
+   },
+   {
+    "code": "1002417",
+    "size": "160X190cm",
+    "price": 583000
+   }
+  ]
+ },
+ {
+  "id": "muebles-5-1",
+  "code": "1000184",
+  "name": "BASE CAMA MODULAR TELA YAKAR",
+  "price": 407000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 5,
+  "img": "catalog/muebles_005_1.webp",
+  "codes": [
+   "1000184",
+   "1000185",
+   "1000186"
+  ],
+  "variants": [
+   {
+    "code": "1000184",
+    "size": "100X190cm",
+    "price": 407000
+   },
+   {
+    "code": "1000185",
+    "size": "120X190cm",
+    "price": 407000
+   }
+  ]
+ },
+ {
+  "id": "muebles-5-2",
+  "code": "1000187",
+  "name": "BASE CAMA TELA ANTI RASGUÑO",
+  "price": 337000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 5,
+  "img": "catalog/muebles_005_2.webp",
+  "codes": [
+   "1000187",
+   "1000188",
+   "1000189"
+  ],
+  "variants": [
+   {
+    "code": "1000187",
+    "size": "100X190cm",
+    "price": 436000
+   },
+   {
+    "code": "1000188",
+    "size": "120X190cm",
+    "price": 436000
+   },
+   {
+    "code": "1000189",
+    "size": "140X190cm",
+    "price": 337000
+   }
+  ]
+ },
+ {
+  "id": "muebles-6-0",
+  "code": "1000190",
+  "name": "BASE CAMA TELA YAKAR",
+  "price": 327000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 6,
+  "img": "catalog/muebles_006_0.webp",
+  "codes": [
+   "1000190",
+   "1000191",
+   "1000192"
+  ],
+  "variants": [
+   {
+    "code": "1000190",
+    "size": "100X190cm",
+    "price": 327000
+   },
+   {
+    "code": "1000191",
+    "size": "120X190cm",
+    "price": 337000
+   },
+   {
+    "code": "1000192",
+    "size": "140X190cm",
+    "price": 347000
+   }
+  ]
+ },
+ {
+  "id": "muebles-6-1",
+  "code": "1000308",
+  "name": "BASE CAMA NIDO TELA YAKAR",
+  "price": 833000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 6,
+  "img": "catalog/muebles_006_1.webp",
+  "codes": [
+   "1000308",
+   "1000309",
+   "1000310"
+  ],
+  "variants": [
+   {
+    "code": "1000308",
+    "size": "100X190cm",
+    "price": 833000
+   },
+   {
+    "code": "1000309",
+    "size": "120X190cm",
+    "price": 853000
+   },
+   {
+    "code": "1000310",
+    "size": "140X190cm",
+    "price": 873000
+   }
+  ]
+ },
+ {
+  "id": "muebles-6-2",
+  "code": "1000196",
+  "name": "ESPALDAR CAPITONEADO TELA",
+  "price": 456000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 6,
+  "img": "catalog/muebles_006_2.webp",
+  "codes": [
+   "1000196",
+   "1000197",
+   "1000198"
+  ],
+  "variants": [
+   {
+    "code": "1000196",
+    "size": null,
+    "price": 456000
+   },
+   {
+    "code": "1000197",
+    "size": null,
+    "price": 456000
+   },
+   {
+    "code": "1000198",
+    "size": null,
+    "price": 456000
+   }
+  ]
+ },
+ {
+  "id": "muebles-7-0",
+  "code": "1000193",
+  "name": "ESPALDAR CAPITONEADO TELA ANTI RASGUÑO",
+  "price": 446000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 7,
+  "img": "catalog/muebles_007_0.webp",
+  "codes": [
+   "1000193",
+   "1000194",
+   "1000195"
+  ],
+  "variants": [
+   {
+    "code": "1000193",
+    "size": null,
+    "price": 545000
+   },
+   {
+    "code": "1000194",
+    "size": null,
+    "price": 545000
+   },
+   {
+    "code": "1000195",
+    "size": null,
+    "price": 446000
+   }
+  ]
+ },
+ {
+  "id": "muebles-7-1",
+  "code": "1002758",
+  "name": "CLOSET 6 PUERTAS 1 CAJON",
+  "price": 719000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 7,
+  "img": "catalog/muebles_007_1.webp"
+ },
+ {
+  "id": "muebles-7-2",
+  "code": "1002496",
+  "name": "ARMARIO LIMA 6 PUERTAS 2 CAJONES",
+  "price": 960000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 7,
+  "img": "catalog/muebles_007_2.webp"
+ },
+ {
+  "id": "muebles-8-0",
+  "code": "1002759",
+  "name": "ARMARIO 4 PUERTAS 2 CAJONES",
+  "price": 799000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 8,
+  "img": "catalog/muebles_008_0.webp"
+ },
+ {
+  "id": "muebles-8-1",
+  "code": "1002760",
+  "name": "CLOSET FLORIDA 4 PUERTAS 2 CAJONES",
+  "price": 999000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 8,
+  "img": "catalog/muebles_008_1.webp"
+ },
+ {
+  "id": "muebles-8-2",
+  "code": "1002513",
+  "name": "TOCADOR CON LUZ 5 CAJONES",
+  "price": 750000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 8,
+  "img": "catalog/muebles_008_2.webp"
+ },
+ {
+  "id": "muebles-9-0",
+  "code": "1002515",
+  "name": "COMBO LUJO ROLEX",
+  "price": 1300000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 9,
+  "img": "catalog/muebles_009_0.webp"
+ },
+ {
+  "id": "muebles-9-1",
+  "code": "1002514",
+  "name": "COMBO LUJO LINEAL",
+  "price": 1084000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 9,
+  "img": "catalog/muebles_009_1.webp",
+  "codes": [
+   "1002514",
+   "1002349"
+  ],
+  "variants": [
+   {
+    "code": "1002514",
+    "size": null,
+    "price": 1084000
+   },
+   {
+    "code": "1002349",
+    "size": null,
+    "price": 1500000
+   }
+  ]
+ },
+ {
+  "id": "muebles-10-0",
+  "code": "1002348",
+  "name": "SOFACAMA CLICK CLACK",
+  "price": 1500000,
+  "catalog": "muebles",
+  "catalogName": "Muebles",
+  "page": 10,
+  "img": "catalog/muebles_010_0.webp"
+ },
+ {
+  "id": "muebles_bc-2",
+  "code": "1000193",
+  "codes": [
+   "1000193",
+   "1000187",
+   "1000194",
+   "1000188",
+   "1000195",
+   "1000189"
+  ],
+  "name": "Combo Alcoba (Colchón + Espaldar + Base Cama)",
+  "price": 1300000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 2,
+  "img": "catalog/muebles_bc_002.webp"
+ },
+ {
+  "id": "muebles_bc-3-0",
+  "code": "1000163",
+  "name": "COLCHON RESORTADO POLIESTER",
+  "price": 668000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 3,
+  "img": "catalog/muebles_bc_003_0.webp",
+  "codes": [
+   "1000163",
+   "1000164",
+   "1000165",
+   "1000166"
+  ],
+  "variants": [
+   {
+    "code": "1000163",
+    "size": "160X190X22cm",
+    "price": 1060000
+   },
+   {
+    "code": "1000164",
+    "size": "140X190X22cm",
+    "price": 863000
+   },
+   {
+    "code": "1000165",
+    "size": "120X190X22cm",
+    "price": 706000
+   },
+   {
+    "code": "1000166",
+    "size": "100X190X22cm",
+    "price": 668000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-3-1",
+  "code": "1000167",
+  "name": "COLCHON RESORTADO TEJIDO DE PUNTO",
+  "price": 697000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 3,
+  "img": "catalog/muebles_bc_003_1.webp",
+  "codes": [
+   "1000167",
+   "1000168",
+   "1000169",
+   "1000170"
+  ],
+  "variants": [
+   {
+    "code": "1000167",
+    "size": "160X190X22cm",
+    "price": 1010000
+   },
+   {
+    "code": "1000168",
+    "size": "140X190X22cm",
+    "price": 873000
+   },
+   {
+    "code": "1000169",
+    "size": "120X190X22cm",
+    "price": 785000
+   },
+   {
+    "code": "1000170",
+    "size": "100X190X22cm",
+    "price": 697000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-3-2",
+  "code": "1000172",
+  "name": "COLCHON DOBLE PILLOW CASATA TEJIDO DE PUNTO",
+  "price": 1373000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 3,
+  "img": "catalog/muebles_bc_003_2.webp",
+  "codes": [
+   "1000172",
+   "1000173",
+   "1000174",
+   "1000175"
+  ],
+  "variants": [
+   {
+    "code": "1000172",
+    "size": "160X190X28cm",
+    "price": 2030000
+   },
+   {
+    "code": "1000173",
+    "size": "140X190X28cm",
+    "price": 1745000
+   },
+   {
+    "code": "1000174",
+    "size": "120X190X28cm",
+    "price": 1550000
+   },
+   {
+    "code": "1000175",
+    "size": "100X190X28cm",
+    "price": 1373000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-4-0",
+  "code": "1000177",
+  "name": "COLCHON DOBLE PILLOW RESORTADO TEJIDO DE PUNTO",
+  "price": 1186000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 4,
+  "img": "catalog/muebles_bc_004_0.webp",
+  "codes": [
+   "1000177",
+   "1000178",
+   "1000179",
+   "1000180"
+  ],
+  "variants": [
+   {
+    "code": "1000177",
+    "size": "160X190X28cm",
+    "price": 1902500
+   },
+   {
+    "code": "1000178",
+    "size": "140X190X28cm",
+    "price": 1530000
+   },
+   {
+    "code": "1000179",
+    "size": "100X190X28cm",
+    "price": 1362500
+   },
+   {
+    "code": "1000180",
+    "size": "100X190X28cm",
+    "price": 1186000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-4-1",
+  "code": "1000176",
+  "name": "COLCHON DOBLE PILLOW RESORTADO LIBRO TEJIDO DE PUNTO",
+  "price": 3235500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 4,
+  "img": "catalog/muebles_bc_004_1.webp",
+  "codes": [
+   "1000176"
+  ],
+  "variants": [
+   {
+    "code": "1000176",
+    "size": "200X200X28cm",
+    "price": 3235500
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-4-2",
+  "code": "1000171",
+  "name": "COLCHON DOBLE PILLOW CASATA LIBRO TEJIDO DE PUNTO",
+  "price": 3627500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 4,
+  "img": "catalog/muebles_bc_004_2.webp",
+  "codes": [
+   "1000171"
+  ],
+  "variants": [
+   {
+    "code": "1000171",
+    "size": "200X200X28cm",
+    "price": 3627500
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-5-0",
+  "code": "1000181",
+  "name": "BASE CAMA MODULAR TELA ANTI RASGUÑO",
+  "price": 572000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 5,
+  "img": "catalog/muebles_bc_005_0.webp",
+  "codes": [
+   "1000181",
+   "1000182",
+   "1000183",
+   "1002417"
+  ],
+  "variants": [
+   {
+    "code": "1000181",
+    "size": "100X190cm",
+    "price": 572000
+   },
+   {
+    "code": "1000182",
+    "size": "120X190cm",
+    "price": 572000
+   },
+   {
+    "code": "1000183",
+    "size": "140X190cm",
+    "price": 572000
+   },
+   {
+    "code": "1002417",
+    "size": "160X190cm",
+    "price": 686000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-5-1",
+  "code": "1000184",
+  "name": "BASE CAMA MODULAR TELA YAKAR",
+  "price": 480000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 5,
+  "img": "catalog/muebles_bc_005_1.webp",
+  "codes": [
+   "1000184",
+   "1000185",
+   "1000186"
+  ],
+  "variants": [
+   {
+    "code": "1000184",
+    "size": "100X190cm",
+    "price": 480000
+   },
+   {
+    "code": "1000185",
+    "size": "120X190cm",
+    "price": 480000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-5-2",
+  "code": "1000187",
+  "name": "BASE CAMA TELA ANTI RASGUÑO",
+  "price": 396500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 5,
+  "img": "catalog/muebles_bc_005_2.webp",
+  "codes": [
+   "1000187",
+   "1000188",
+   "1000189"
+  ],
+  "variants": [
+   {
+    "code": "1000187",
+    "size": "100X190cm",
+    "price": 513000
+   },
+   {
+    "code": "1000188",
+    "size": "120X190cm",
+    "price": 396500
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-6-0",
+  "code": "1000190",
+  "name": "BASE CAMA TELA YAKAR",
+  "price": 385000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 6,
+  "img": "catalog/muebles_bc_006_0.webp",
+  "codes": [
+   "1000190",
+   "1000191",
+   "1000192"
+  ],
+  "variants": [
+   {
+    "code": "1000190",
+    "size": "100X190cm",
+    "price": 385000
+   },
+   {
+    "code": "1000191",
+    "size": "120X190cm",
+    "price": 396500
+   },
+   {
+    "code": "1000192",
+    "size": "140X190cm",
+    "price": 408500
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-6-1",
+  "code": "1000308",
+  "name": "BASE CAMA NIDO TELA YAKAR",
+  "price": 980000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 6,
+  "img": "catalog/muebles_bc_006_1.webp",
+  "codes": [
+   "1000308",
+   "1000309",
+   "1000310"
+  ],
+  "variants": [
+   {
+    "code": "1000308",
+    "size": "100X190cm",
+    "price": 980000
+   },
+   {
+    "code": "1000309",
+    "size": "120X190cm",
+    "price": 1004000
+   },
+   {
+    "code": "1000310",
+    "size": "140X190cm",
+    "price": 1027000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-6-2",
+  "code": "1000196",
+  "name": "ESPALDAR CAPITONEADO TELA",
+  "price": 536500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 6,
+  "img": "catalog/muebles_bc_006_2.webp",
+  "codes": [
+   "1000196",
+   "1000197",
+   "1000198"
+  ],
+  "variants": [
+   {
+    "code": "1000196",
+    "size": null,
+    "price": 536500
+   },
+   {
+    "code": "1000197",
+    "size": null,
+    "price": 536500
+   },
+   {
+    "code": "1000198",
+    "size": null,
+    "price": 536500
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-7-0",
+  "code": "1000193",
+  "name": "ESPALDAR CAPITONEADO TELA ANTI RASGUÑO",
+  "price": 525000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 7,
+  "img": "catalog/muebles_bc_007_0.webp",
+  "codes": [
+   "1000193",
+   "1000194",
+   "1000195"
+  ],
+  "variants": [
+   {
+    "code": "1000193",
+    "size": null,
+    "price": 641500
+   },
+   {
+    "code": "1000194",
+    "size": null,
+    "price": 641500
+   },
+   {
+    "code": "1000195",
+    "size": null,
+    "price": 525000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-7-1",
+  "code": "1002758",
+  "name": "CLOSET 6 PUERTAS 1 CAJON",
+  "price": 846000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 7,
+  "img": "catalog/muebles_bc_007_1.webp"
+ },
+ {
+  "id": "muebles_bc-7-2",
+  "code": "1002496",
+  "name": "ARMARIO LIMA 6 PUERTAS 2 CAJONES",
+  "price": 1129500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 7,
+  "img": "catalog/muebles_bc_007_2.webp"
+ },
+ {
+  "id": "muebles_bc-8-0",
+  "code": "1002759",
+  "name": "ARMARIO 4 PUERTAS 2 CAJONES",
+  "price": 940000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 8,
+  "img": "catalog/muebles_bc_008_0.webp"
+ },
+ {
+  "id": "muebles_bc-8-1",
+  "code": "1002760",
+  "name": "CLOSET FLORIDA 4 PUERTAS 2 CAJONES",
+  "price": 1175000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 8,
+  "img": "catalog/muebles_bc_008_1.webp"
+ },
+ {
+  "id": "muebles_bc-8-2",
+  "code": "1002513",
+  "name": "TOCADOR CON LUZ 5 CAJONES",
+  "price": 882500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 8,
+  "img": "catalog/muebles_bc_008_2.webp"
+ },
+ {
+  "id": "muebles_bc-9-0",
+  "code": "1002515",
+  "name": "COMBO LUJO ROLEX",
+  "price": 1529500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 9,
+  "img": "catalog/muebles_bc_009_0.webp"
+ },
+ {
+  "id": "muebles_bc-9-1",
+  "code": "1002514",
+  "name": "COMBO LUJO LINEAL",
+  "price": 1275500,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 9,
+  "img": "catalog/muebles_bc_009_1.webp",
+  "codes": [
+   "1002514",
+   "1002349"
+  ],
+  "variants": [
+   {
+    "code": "1002514",
+    "size": null,
+    "price": 1275500
+   },
+   {
+    "code": "1002349",
+    "size": null,
+    "price": 1765000
+   }
+  ]
+ },
+ {
+  "id": "muebles_bc-10-0",
+  "code": "1002348",
+  "name": "SOFACAMA CLICK CLACK",
+  "price": 1765000,
+  "catalog": "muebles_bc",
+  "catalogName": "Muebles Bajo Cauca",
+  "page": 10,
+  "img": "catalog/muebles_bc_010_0.webp"
+ }
+]

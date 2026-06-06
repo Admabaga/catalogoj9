@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: catalogo-j9
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: false
+    routes:
+      # SPA: cualquier ruta sirve index.html
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      # Assets con hash: cache inmutable de 1 año
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=61536000, immutable
+      # Imágenes del catálogo: cache larga
+      - path: /catalog/*
+        name: Cache-Control
+        value: public, max-age=6592000
