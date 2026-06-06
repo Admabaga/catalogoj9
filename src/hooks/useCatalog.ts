@@ -2,7 +2,7 @@ import { useDeferredValue, useMemo, useState } from "react";
 import type { Product } from "../types";
 import { PAGE_SIZE, type SortKey } from "../constants";
 
-const ALL_CATEGORIES = "all";
+export const ALL_CATEGORIES = "all";
 
 const matchesQuery = (product: Product, query: string): boolean =>
   product.name.toLowerCase().includes(query) ||
@@ -15,11 +15,14 @@ const sorters: Record<SortKey, ((a: Product, b: Product) => number) | null> = {
   "price-desc": (a, b) => (b.price ?? -1) - (a.price ?? -1),
 };
 
-/** Filtro + búsqueda + orden + paginación incremental del catálogo. */
-export function useCatalog(products: Product[]) {
-  const [category, setCategory] = useState<string>(ALL_CATEGORIES);
-  const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<SortKey>("relevance");
+interface CatalogOptions {
+  category: string;
+  query: string;
+  sort: SortKey;
+}
+
+export function useCatalog(products: Product[], opts: CatalogOptions) {
+  const { category, query, sort } = opts;
   const [limit, setLimit] = useState(PAGE_SIZE);
 
   const deferredQuery = useDeferredValue(query.trim().toLowerCase());
@@ -33,23 +36,11 @@ export function useCatalog(products: Product[]) {
     return sorter ? [...list].sort(sorter) : list;
   }, [products, category, deferredQuery, sort]);
 
-  const selectCategory = (next: string) => {
-    setCategory(next);
-    setLimit(PAGE_SIZE);
-  };
-  const search = (next: string) => {
-    setQuery(next);
-    setLimit(PAGE_SIZE);
-  };
+  const resetLimit = () => setLimit(PAGE_SIZE);
   const loadMore = () => setLimit((l) => l + PAGE_SIZE * 2);
 
   return {
-    category,
-    query,
-    sort,
-    setSort,
-    selectCategory,
-    search,
+    resetLimit,
     loadMore,
     filtered,
     visible: filtered.slice(0, limit),
