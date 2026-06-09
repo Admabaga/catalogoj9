@@ -3,7 +3,7 @@ export const STORE = {
   name: "Catálogo J9",
   tagline: "Tecnología, hogar, energía y muebles",
   // WhatsApp del asesor en formato internacional sin + ni espacios
-  whatsapp: "573218854756",
+  whatsapp: "573017692636",
   // Texto del banner superior
   promo: "Envíos a todo el país · Crédito y contado · Asesoría personalizada",
   // URL pública del sitio (para metadatos al compartir el link)

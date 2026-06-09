@@ -40,7 +40,7 @@ números mágicos sueltos (centralizados en `constants.ts`).
 
 ## Editar datos de la tienda
 `src/config.ts`:
-- `whatsapp`: número del asesor en formato internacional sin `+` (ej. `573218854756`).
+- `whatsapp`: número del asesor en formato internacional sin `+` (ej. `573015647384`).
 - `name`, `tagline`, `promo`: textos de marca.
 - `CATEGORIES`: etiquetas de las pestañas.
 
